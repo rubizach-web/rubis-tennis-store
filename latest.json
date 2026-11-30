@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-11-29T09:27:59.934Z",
+    "startedAt": "2026-11-30T21:41:39.182Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -10,8 +10,8 @@
     "manual": 11,
     "notFound": 0,
     "errors": 0,
-    "inStock": 114,
-    "outOfStock": 101,
+    "inStock": 113,
+    "outOfStock": 102,
     "writes": 0
   },
   "products": [
@@ -648,11 +648,11 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
+        "41",
+        "42",
         "47"
       ],
       "supplierSizes": [
-        "41",
-        "42",
         "42.5",
         "43",
         "44",
@@ -667,7 +667,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 4 AC Men Gen9 Babolat",
       "supplierColor": "Black / Yellow",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 41, 42, 42.5, 43, 44, 44.5, 45, 46 · מידות שהספק לא מציע בכלל: 47",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 42.5, 43, 44, 44.5, 45, 46 · מידות שהספק לא מציע בכלל: 41, 42, 47",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -1058,9 +1058,10 @@
       "supplier": "babolat",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 0 (4\")"
+      ],
       "supplierSizes": [
-        "0",
         "1",
         "2",
         "3"
@@ -1072,7 +1073,7 @@
       },
       "supplierTitle": "מחבט טניס בבולט 270 גרם Pure Drive Lite Gen11 Babolat",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 0 (4\"), ידית 1 (1/8 4), ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4), ידית 2 (1/4 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2556,14 +2557,13 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [
         "ידית 1 (1/8 4)",
+        "ידית 2 (1/4 4)",
         "ידית 3 (3/8 4)"
       ],
-      "supplierSizes": [
-        "4 1/4\" (2)"
-      ],
+      "supplierSizes": [],
       "link": {
         "ref": "39786",
         "url": "https://wilson.co.il/product/clash-100l-v3-reverse-tennis-racket/",
@@ -2571,7 +2571,7 @@
       },
       "supplierTitle": "מחבט טניס | Clash 100L V3 Reverse",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4)",
+      "detail": "אף אחת מהמידות שלך לא זמינה אצל הספק",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
