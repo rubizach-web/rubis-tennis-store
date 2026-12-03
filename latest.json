@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-12-02T06:07:13.060Z",
+    "startedAt": "2026-12-03T10:37:59.300Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -3868,9 +3868,10 @@
       "supplier": "yonex",
       "before": true,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 1 (1/8 4)"
+      ],
       "supplierSizes": [
-        "G1 - Blast blue",
         "G2 - Blast blue",
         "G3 - blast blue"
       ],
@@ -3881,7 +3882,7 @@
       },
       "supplierTitle": "YONEX EZONE 100 300g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4), ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4) · מידות שהספק לא מציע בכלל: ידית 1 (1/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -6557,12 +6558,6 @@
       "detail": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-club-backpack-2522-red/",
-          "url": "https://www.tennis-online.co.il/product/yonex-club-backpack-2522-red/",
-          "title": "תיק גב טניס YONEX CLUB backpack 2522 red",
-          "score": 0.55
-        },
         {
           "ref": "https://www.tennis-online.co.il/product/yonex-club-line-backpack-26l/",
           "url": "https://www.tennis-online.co.il/product/yonex-club-line-backpack-26l/",
