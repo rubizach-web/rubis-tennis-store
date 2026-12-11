@@ -1,20 +1,66 @@
 {
   "summary": {
-    "startedAt": "2026-12-09T23:43:46.080Z",
+    "startedAt": "2026-12-11T01:57:08.053Z",
     "dryRun": true,
     "total": 215,
-    "checked": 102,
-    "linkedNow": 102,
-    "needsLink": 96,
+    "checked": 113,
+    "linkedNow": 113,
+    "needsLink": 85,
     "unknownSupplier": 6,
     "manual": 11,
     "notFound": 0,
     "errors": 0,
-    "inStock": 104,
-    "outOfStock": 111,
+    "inStock": 112,
+    "outOfStock": 103,
     "writes": 0
   },
   "products": [
+    {
+      "id": "46kcpxxsn",
+      "name": " BABOLAT JET MACH 4 AC RED",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": false,
+      "after": true,
+      "unavailableSizes": [],
+      "supplierSizes": [
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "link": {
+        "ref": "1429",
+        "url": "https://babolat.co.il/product/1429",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 4 AC Babolat",
+      "supplierColor": "Red",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 42, 43, 44, 45",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1429",
+          "url": "https://babolat.co.il/product/1429",
+          "title": "נעלי טניס בבולט Jet Mach 4 AC Babolat",
+          "color": "Red",
+          "score": 1
+        },
+        {
+          "ref": "1430",
+          "url": "https://babolat.co.il/product/1430",
+          "title": "נעלי טניס בבולט Jet Mach 4 AC Men Gen9 Babolat",
+          "score": 0.71
+        },
+        {
+          "ref": "1428",
+          "url": "https://babolat.co.il/product/1428",
+          "title": "נעלי טניס בבולט Jet Mach 4 AC Men Babolat",
+          "color": "Beige / Dark Blue",
+          "score": 0.6
+        }
+      ]
+    },
     {
       "id": "2sb4ezdbz",
       "name": "(YONEX VCORE 26 (8th gen",
@@ -273,6 +319,328 @@
       ]
     },
     {
+      "id": "0wxvzziic",
+      "name": "BABOLAT JET MACH 3 AC BLACK-GOLD",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": false,
+      "after": true,
+      "unavailableSizes": [
+        "40.5"
+      ],
+      "supplierSizes": [
+        "40",
+        "48"
+      ],
+      "link": {
+        "ref": "749",
+        "url": "https://babolat.co.il/product/749",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
+      "supplierColor": "Black/Gold",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40, 48 · מידות שהספק לא מציע בכלל: 40.5",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "749",
+          "url": "https://babolat.co.il/product/749",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
+          "color": "Black/Gold",
+          "score": 1
+        },
+        {
+          "ref": "824",
+          "url": "https://babolat.co.il/product/824",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
+          "color": "Black / Pink",
+          "score": 1
+        },
+        {
+          "ref": "1173",
+          "url": "https://babolat.co.il/product/1173",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "Coral / Gold Fusion",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "zcamukbly",
+      "name": "BABOLAT JET MACH 3 AC GIRL LIGTH BLUE",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": true,
+      "after": true,
+      "unavailableSizes": [
+        "37",
+        "40"
+      ],
+      "supplierSizes": [
+        "36.5",
+        "38.5",
+        "39"
+      ],
+      "link": {
+        "ref": "1175",
+        "url": "https://babolat.co.il/product/1175",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+      "supplierColor": "French Blue",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 38.5, 39",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
+          "score": 1
+        },
+        {
+          "ref": "449",
+          "url": "https://babolat.co.il/product/449",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
+          "color": "Blue",
+          "score": 0.65
+        },
+        {
+          "ref": "961",
+          "url": "https://babolat.co.il/product/961",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
+          "color": "French Blue",
+          "score": 0.65
+        }
+      ]
+    },
+    {
+      "id": "8web51mdl",
+      "name": "BABOLAT JET MACH 3 AC GIRL RED",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": false,
+      "after": true,
+      "unavailableSizes": [],
+      "supplierSizes": [
+        "37",
+        "38",
+        "38.5",
+        "39",
+        "40"
+      ],
+      "link": {
+        "ref": "1372",
+        "url": "https://babolat.co.il/product/1372",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+      "supplierColor": "Red",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 37, 38, 38.5, 39, 40",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1372",
+          "url": "https://babolat.co.il/product/1372",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "Red",
+          "score": 1
+        },
+        {
+          "ref": "1173",
+          "url": "https://babolat.co.il/product/1173",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "Coral / Gold Fusion",
+          "score": 0.6
+        },
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "id": "50o93w6pd",
+      "name": "BABOLAT JET MACH 3 AC JUNIOR YELLOW",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": false,
+      "after": true,
+      "unavailableSizes": [
+        "36"
+      ],
+      "supplierSizes": [
+        "37",
+        "38",
+        "38.5",
+        "39",
+        "40"
+      ],
+      "link": {
+        "ref": "1370",
+        "url": "https://babolat.co.il/product/1370",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Boy Junior Babolat",
+      "supplierColor": "Yellow",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 37, 38, 38.5, 39, 40 · מידות שהספק לא מציע בכלל: 36",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1370",
+          "url": "https://babolat.co.il/product/1370",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Boy Junior Babolat",
+          "color": "Yellow",
+          "score": 1
+        },
+        {
+          "ref": "1173",
+          "url": "https://babolat.co.il/product/1173",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "Coral / Gold Fusion",
+          "score": 0.6
+        },
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "id": "g3gwofbvf",
+      "name": "BABOLAT JET MACH 3 AC WIDE  BLACK",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": false,
+      "after": true,
+      "unavailableSizes": [
+        "42"
+      ],
+      "supplierSizes": [
+        "44",
+        "44.5"
+      ],
+      "link": {
+        "ref": "1299",
+        "url": "https://babolat.co.il/product/1299",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
+      "supplierColor": "Black / White",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44, 44.5 · מידות שהספק לא מציע בכלל: 42",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1299",
+          "url": "https://babolat.co.il/product/1299",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
+          "color": "Black / White",
+          "score": 1
+        },
+        {
+          "ref": "1166",
+          "url": "https://babolat.co.il/product/1166",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
+          "color": "White / Blue",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "id": "6uco5jw62",
+      "name": "BABOLAT JET MACH 3 AC WIDE BLUE-WHITE-RED",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": false,
+      "after": true,
+      "unavailableSizes": [
+        "42",
+        "44",
+        "48"
+      ],
+      "supplierSizes": [
+        "45",
+        "49"
+      ],
+      "link": {
+        "ref": "1166",
+        "url": "https://babolat.co.il/product/1166",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
+      "supplierColor": "White / Blue",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 45, 49 · מידות שהספק לא מציע בכלל: 42, 48",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1166",
+          "url": "https://babolat.co.il/product/1166",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
+          "color": "White / Blue",
+          "score": 1
+        },
+        {
+          "ref": "1299",
+          "url": "https://babolat.co.il/product/1299",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
+          "color": "Black / White",
+          "score": 0.98
+        }
+      ]
+    },
+    {
+      "id": "y8bfamh7d",
+      "name": "BABOLAT JET MACH 3 AC WOMEN PURPEL-BLACK",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": true,
+      "after": true,
+      "unavailableSizes": [
+        "41"
+      ],
+      "supplierSizes": [
+        "38.5"
+      ],
+      "link": {
+        "ref": "824",
+        "url": "https://babolat.co.il/product/824",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
+      "supplierColor": "Black / Pink",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 38.5 · מידות שהספק לא מציע בכלל: 41",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "824",
+          "url": "https://babolat.co.il/product/824",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
+          "color": "Black / Pink",
+          "score": 1
+        },
+        {
+          "ref": "961",
+          "url": "https://babolat.co.il/product/961",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
+          "color": "French Blue",
+          "score": 0.6
+        },
+        {
+          "ref": "749",
+          "url": "https://babolat.co.il/product/749",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
+          "color": "Black/Gold",
+          "score": 0.5
+        }
+      ]
+    },
+    {
       "id": "6ltbz2ho6",
       "name": "BABOLAT JET MACH 4 GEN 9",
       "outcome": "linked",
@@ -298,7 +666,7 @@
         "status": "auto"
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 4 AC Men Gen9 Babolat",
-      "supplierColor": null,
+      "supplierColor": "Black / Yellow",
       "detail": "במלאי אצל הספק. מידות שאפשר למכור: 42.5, 43, 44, 44.5, 45, 46 · מידות שהספק לא מציע בכלל: 41, 42, 47",
       "linkReason": "התאמה ודאית",
       "suggestions": [
@@ -312,13 +680,155 @@
           "ref": "1428",
           "url": "https://babolat.co.il/product/1428",
           "title": "נעלי טניס בבולט Jet Mach 4 AC Men Babolat",
+          "color": "Beige / Dark Blue",
           "score": 0.32
         },
         {
           "ref": "1429",
           "url": "https://babolat.co.il/product/1429",
           "title": "נעלי טניס בבולט Jet Mach 4 AC Babolat",
+          "color": "Red",
           "score": 0.32
+        }
+      ]
+    },
+    {
+      "id": "ik4bw4tpw",
+      "name": "BABOLAT JET TERE 2 WHITE",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": false,
+      "after": true,
+      "unavailableSizes": [],
+      "supplierSizes": [
+        "44.5",
+        "45",
+        "46"
+      ],
+      "link": {
+        "ref": "1165",
+        "url": "https://babolat.co.il/product/1165",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
+      "supplierColor": "White",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44.5, 45, 46",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1165",
+          "url": "https://babolat.co.il/product/1165",
+          "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
+          "color": "White",
+          "score": 0.95
+        },
+        {
+          "ref": "1490",
+          "url": "https://babolat.co.il/product/1490",
+          "title": "נעלי טניס בבולט Jet Tere 2 Wimbledon AC Men Babolat",
+          "color": "White",
+          "score": 0.82
+        },
+        {
+          "ref": "1504",
+          "url": "https://babolat.co.il/product/1504",
+          "title": "נעלי טניס בבולט Jet Tere 2 Wimbledon AC Women Babolat",
+          "color": "White",
+          "score": 0.82
+        }
+      ]
+    },
+    {
+      "id": "zxc1uoul5",
+      "name": "BABOLAT PROPULSE 3 AC GIRL WHITE",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": true,
+      "after": true,
+      "unavailableSizes": [
+        "37",
+        "39",
+        "40"
+      ],
+      "supplierSizes": [
+        "36.5",
+        "38.5"
+      ],
+      "link": {
+        "ref": "1350",
+        "url": "https://babolat.co.il/product/1350",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Propulse 3 AC Junior Girl Babolat",
+      "supplierColor": "White / Coral",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 36.5, 38.5 · מידות שהספק לא מציע בכלל: 37, 39, 40",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1350",
+          "url": "https://babolat.co.il/product/1350",
+          "title": "נעלי טניס בבולט Propulse 3 AC Junior Girl Babolat",
+          "color": "White / Coral",
+          "score": 1
+        },
+        {
+          "ref": "1569",
+          "url": "https://babolat.co.il/product/1569",
+          "title": "נעלי טניס בבולט Propulse 3 AC Junior Girl Babolat",
+          "color": "Evening Sand",
+          "score": 0.6
+        },
+        {
+          "ref": "1570",
+          "url": "https://babolat.co.il/product/1570",
+          "title": "נעלי טניס בבולט Propulse 3 AC Junior Babolat",
+          "color": "Forever Blue",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "id": "oyqel3p19",
+      "name": "BABOLAT PROPULSE FURY 3 AC GREY-YELLOW",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": false,
+      "after": true,
+      "unavailableSizes": [],
+      "supplierSizes": [
+        "41",
+        "42.5",
+        "44.5",
+        "45",
+        "46",
+        "46.5",
+        "47",
+        "48",
+        "49"
+      ],
+      "link": {
+        "ref": "902",
+        "url": "https://babolat.co.il/product/902",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+      "supplierColor": "Grey / Yellow",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 41, 42.5, 44.5, 45, 46, 46.5, 47, 48, 49",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "902",
+          "url": "https://babolat.co.il/product/902",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Grey / Yellow",
+          "score": 1
+        },
+        {
+          "ref": "1298",
+          "url": "https://babolat.co.il/product/1298",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Grey / White",
+          "score": 1
         }
       ]
     },
@@ -3955,41 +4465,6 @@
       "suggestions": []
     },
     {
-      "id": "46kcpxxsn",
-      "name": " BABOLAT JET MACH 4 AC RED",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "1428",
-          "url": "https://babolat.co.il/product/1428",
-          "title": "נעלי טניס בבולט Jet Mach 4 AC Men Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1429",
-          "url": "https://babolat.co.il/product/1429",
-          "title": "נעלי טניס בבולט Jet Mach 4 AC Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1505",
-          "url": "https://babolat.co.il/product/1505",
-          "title": "נעלי טניס בבולט Jet Mach 4 AC Women Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
       "id": "efx30f765",
       "name": " YONEX VCORE 25 red ruby",
       "outcome": "needs_link",
@@ -4028,21 +4503,24 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
+          "ref": "1570",
+          "url": "https://babolat.co.il/product/1570",
+          "title": "נעלי טניס בבולט Propulse 3 AC Junior Babolat",
+          "color": "Forever Blue",
+          "score": 1
+        },
+        {
           "ref": "1346",
           "url": "https://babolat.co.il/product/1346",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
+          "color": "Drive Blue",
           "score": 1
         },
         {
           "ref": "1347",
           "url": "https://babolat.co.il/product/1347",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1348",
-          "url": "https://babolat.co.il/product/1348",
-          "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
+          "color": "Blue / White",
           "score": 1
         }
       ]
@@ -4077,41 +4555,6 @@
       ]
     },
     {
-      "id": "0wxvzziic",
-      "name": "BABOLAT JET MACH 3 AC BLACK-GOLD",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "449",
-          "url": "https://babolat.co.il/product/449",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
-          "score": 1
-        },
-        {
-          "ref": "749",
-          "url": "https://babolat.co.il/product/749",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
-          "score": 1
-        },
-        {
-          "ref": "824",
-          "url": "https://babolat.co.il/product/824",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
       "id": "pabjb5c5o",
       "name": "BABOLAT JET MACH 3 AC BLUE-ORANGE",
       "outcome": "needs_link",
@@ -4130,88 +4573,21 @@
           "ref": "449",
           "url": "https://babolat.co.il/product/449",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
+          "color": "Blue",
           "score": 1
         },
         {
-          "ref": "749",
-          "url": "https://babolat.co.il/product/749",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
-          "score": 1
-        },
-        {
-          "ref": "824",
-          "url": "https://babolat.co.il/product/824",
+          "ref": "961",
+          "url": "https://babolat.co.il/product/961",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "zcamukbly",
-      "name": "BABOLAT JET MACH 3 AC GIRL LIGTH BLUE",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": true,
-      "after": true,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "1173",
-          "url": "https://babolat.co.il/product/1173",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
           "score": 1
         },
         {
           "ref": "1175",
           "url": "https://babolat.co.il/product/1175",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1372",
-          "url": "https://babolat.co.il/product/1372",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "8web51mdl",
-      "name": "BABOLAT JET MACH 3 AC GIRL RED",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "1173",
-          "url": "https://babolat.co.il/product/1173",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1175",
-          "url": "https://babolat.co.il/product/1175",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1372",
-          "url": "https://babolat.co.il/product/1372",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
           "score": 1
         }
       ]
@@ -4228,26 +4604,29 @@
       "link": null,
       "supplierTitle": null,
       "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
+      "detail": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
+      "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
         {
           "ref": "1173",
           "url": "https://babolat.co.il/product/1173",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
+          "color": "Coral / Gold Fusion",
+          "score": 0.6
         },
         {
           "ref": "1175",
           "url": "https://babolat.co.il/product/1175",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
+          "color": "French Blue",
+          "score": 0.6
         },
         {
           "ref": "1372",
           "url": "https://babolat.co.il/product/1372",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
+          "color": "Red",
+          "score": 0.6
         }
       ]
     },
@@ -4267,143 +4646,17 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
-          "ref": "1173",
-          "url": "https://babolat.co.il/product/1173",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
-        },
-        {
           "ref": "1175",
           "url": "https://babolat.co.il/product/1175",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
           "score": 1
         },
         {
-          "ref": "1370",
-          "url": "https://babolat.co.il/product/1370",
+          "ref": "1371",
+          "url": "https://babolat.co.il/product/1371",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Boy Junior Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "50o93w6pd",
-      "name": "BABOLAT JET MACH 3 AC JUNIOR YELLOW",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "1173",
-          "url": "https://babolat.co.il/product/1173",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1175",
-          "url": "https://babolat.co.il/product/1175",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1370",
-          "url": "https://babolat.co.il/product/1370",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Boy Junior Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "g3gwofbvf",
-      "name": "BABOLAT JET MACH 3 AC WIDE  BLACK",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "1166",
-          "url": "https://babolat.co.il/product/1166",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1299",
-          "url": "https://babolat.co.il/product/1299",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "6uco5jw62",
-      "name": "BABOLAT JET MACH 3 AC WIDE BLUE-WHITE-RED",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "1166",
-          "url": "https://babolat.co.il/product/1166",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1299",
-          "url": "https://babolat.co.il/product/1299",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "y8bfamh7d",
-      "name": "BABOLAT JET MACH 3 AC WOMEN PURPEL-BLACK",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": true,
-      "after": true,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "824",
-          "url": "https://babolat.co.il/product/824",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
-          "score": 1
-        },
-        {
-          "ref": "961",
-          "url": "https://babolat.co.il/product/961",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
+          "color": "Sodalite Blue",
           "score": 1
         }
       ]
@@ -4424,22 +4677,25 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
-          "ref": "1428",
-          "url": "https://babolat.co.il/product/1428",
-          "title": "נעלי טניס בבולט Jet Mach 4 AC Men Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1429",
-          "url": "https://babolat.co.il/product/1429",
-          "title": "נעלי טניס בבולט Jet Mach 4 AC Babolat",
-          "score": 1
-        },
-        {
           "ref": "1505",
           "url": "https://babolat.co.il/product/1505",
           "title": "נעלי טניס בבולט Jet Mach 4 AC Women Babolat",
+          "color": "Lavender / White",
           "score": 1
+        },
+        {
+          "ref": "1506",
+          "url": "https://babolat.co.il/product/1506",
+          "title": "נעלי טניס בבולט Jet Mach 4 AC Women Babolat",
+          "color": "Cream Lavender",
+          "score": 1
+        },
+        {
+          "ref": "1428",
+          "url": "https://babolat.co.il/product/1428",
+          "title": "נעלי טניס בבולט Jet Mach 4 AC Men Babolat",
+          "color": "Beige / Dark Blue",
+          "score": 0.6
         }
       ]
     },
@@ -4462,19 +4718,15 @@
           "ref": "1164",
           "url": "https://babolat.co.il/product/1164",
           "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
-        },
-        {
-          "ref": "1165",
-          "url": "https://babolat.co.il/product/1165",
-          "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
+          "color": "Blue",
+          "score": 0.95
         },
         {
           "ref": "1331",
           "url": "https://babolat.co.il/product/1331",
           "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
+          "color": "Blue Atoll",
+          "score": 0.95
         }
       ]
     },
@@ -4497,89 +4749,15 @@
           "ref": "1164",
           "url": "https://babolat.co.il/product/1164",
           "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
-        },
-        {
-          "ref": "1165",
-          "url": "https://babolat.co.il/product/1165",
-          "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
+          "color": "Blue",
+          "score": 0.95
         },
         {
           "ref": "1331",
           "url": "https://babolat.co.il/product/1331",
           "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
-        }
-      ]
-    },
-    {
-      "id": "ik4bw4tpw",
-      "name": "BABOLAT JET TERE 2 WHITE",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "1164",
-          "url": "https://babolat.co.il/product/1164",
-          "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
-        },
-        {
-          "ref": "1165",
-          "url": "https://babolat.co.il/product/1165",
-          "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
-        },
-        {
-          "ref": "1331",
-          "url": "https://babolat.co.il/product/1331",
-          "title": "נעלי טניס בבולט Jet Tere 2 AC Men Babolat",
-          "score": 0.8
-        }
-      ]
-    },
-    {
-      "id": "zxc1uoul5",
-      "name": "BABOLAT PROPULSE 3 AC GIRL WHITE",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": true,
-      "after": true,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "1350",
-          "url": "https://babolat.co.il/product/1350",
-          "title": "נעלי טניס בבולט Propulse 3 AC Junior Girl Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1516",
-          "url": "https://babolat.co.il/product/1516",
-          "title": "נעלי טניס בבולט Propulse 3 AC Junior Girl Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1569",
-          "url": "https://babolat.co.il/product/1569",
-          "title": "נעלי טניס בבולט Propulse 3 AC Junior Girl Babolat",
-          "score": 1
+          "color": "Blue Atoll",
+          "score": 0.95
         }
       ]
     },
@@ -4602,18 +4780,21 @@
           "ref": "1346",
           "url": "https://babolat.co.il/product/1346",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
+          "color": "Drive Blue",
           "score": 1
         },
         {
           "ref": "1347",
           "url": "https://babolat.co.il/product/1347",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
+          "color": "Blue / White",
           "score": 1
         },
         {
           "ref": "1348",
           "url": "https://babolat.co.il/product/1348",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
+          "color": "Orange",
           "score": 1
         }
       ]
@@ -4634,21 +4815,24 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
-          "ref": "902",
-          "url": "https://babolat.co.il/product/902",
+          "ref": "1162",
+          "url": "https://babolat.co.il/product/1162",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Blue",
           "score": 1
         },
         {
           "ref": "940",
           "url": "https://babolat.co.il/product/940",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "White / Blue",
           "score": 1
         },
         {
           "ref": "1124",
           "url": "https://babolat.co.il/product/1124",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Blue / Pink",
           "score": 1
         }
       ]
@@ -4669,21 +4853,24 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
-          "ref": "902",
-          "url": "https://babolat.co.il/product/902",
+          "ref": "1162",
+          "url": "https://babolat.co.il/product/1162",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Blue",
           "score": 1
         },
         {
           "ref": "940",
           "url": "https://babolat.co.il/product/940",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "White / Blue",
           "score": 1
         },
         {
           "ref": "1124",
           "url": "https://babolat.co.il/product/1124",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Blue / Pink",
           "score": 1
         }
       ]
@@ -4704,56 +4891,24 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
-          "ref": "902",
-          "url": "https://babolat.co.il/product/902",
-          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
-          "score": 1
-        },
-        {
           "ref": "940",
           "url": "https://babolat.co.il/product/940",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "White / Blue",
           "score": 1
         },
         {
-          "ref": "1124",
-          "url": "https://babolat.co.il/product/1124",
+          "ref": "1466",
+          "url": "https://babolat.co.il/product/1466",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "oyqel3p19",
-      "name": "BABOLAT PROPULSE FURY 3 AC GREY-YELLOW",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "902",
-          "url": "https://babolat.co.il/product/902",
-          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "White / Blue",
           "score": 1
         },
         {
-          "ref": "940",
-          "url": "https://babolat.co.il/product/940",
+          "ref": "1162",
+          "url": "https://babolat.co.il/product/1162",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1124",
-          "url": "https://babolat.co.il/product/1124",
-          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Blue",
           "score": 1
         }
       ]
@@ -4777,18 +4932,14 @@
           "ref": "902",
           "url": "https://babolat.co.il/product/902",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Grey / Yellow",
           "score": 1
         },
         {
-          "ref": "940",
-          "url": "https://babolat.co.il/product/940",
+          "ref": "1298",
+          "url": "https://babolat.co.il/product/1298",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1124",
-          "url": "https://babolat.co.il/product/1124",
-          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Grey / White",
           "score": 1
         }
       ]
@@ -4809,21 +4960,24 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
-          "ref": "902",
-          "url": "https://babolat.co.il/product/902",
+          "ref": "1124",
+          "url": "https://babolat.co.il/product/1124",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Blue / Pink",
+          "score": 1
+        },
+        {
+          "ref": "1162",
+          "url": "https://babolat.co.il/product/1162",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Blue",
           "score": 1
         },
         {
           "ref": "940",
           "url": "https://babolat.co.il/product/940",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1124",
-          "url": "https://babolat.co.il/product/1124",
-          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "White / Blue",
           "score": 1
         }
       ]
@@ -5068,19 +5222,22 @@
           "ref": "1283",
           "url": "https://babolat.co.il/product/1283",
           "title": "נעלי טניס בבולט SFX4 AC Babolat",
+          "color": "Grey / White",
+          "score": 1
+        },
+        {
+          "ref": "1301",
+          "url": "https://babolat.co.il/product/1301",
+          "title": "נעלי טניס בבולט SFX4 AC Women Babolat",
+          "color": "Lunar Rock",
           "score": 1
         },
         {
           "ref": "1284",
           "url": "https://babolat.co.il/product/1284",
           "title": "נעלי טניס בבולט SFX4 AC Babolat",
-          "score": 1
-        },
-        {
-          "ref": "1285",
-          "url": "https://babolat.co.il/product/1285",
-          "title": "נעלי טניס בבולט SFX4 AC Babolat",
-          "score": 1
+          "color": "White / Blue",
+          "score": 0.6
         }
       ]
     },
