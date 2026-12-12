@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-12-11T01:57:08.053Z",
+    "startedAt": "2026-12-12T01:53:19.834Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -828,6 +828,13 @@
           "url": "https://babolat.co.il/product/1298",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
           "color": "Grey / White",
+          "score": 1
+        },
+        {
+          "ref": "1574",
+          "url": "https://babolat.co.il/product/1574",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Port Royale",
           "score": 1
         }
       ]
@@ -3652,9 +3659,10 @@
       "supplier": "wilson",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -3664,7 +3672,7 @@
       },
       "supplierTitle": "מחבט טניס | Ultra 100 V5 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -4940,6 +4948,13 @@
           "url": "https://babolat.co.il/product/1298",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
           "color": "Grey / White",
+          "score": 1
+        },
+        {
+          "ref": "1574",
+          "url": "https://babolat.co.il/product/1574",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Port Royale",
           "score": 1
         }
       ]
