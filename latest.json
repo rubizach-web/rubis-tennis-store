@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-12-14T00:05:37.924Z",
+    "startedAt": "2026-12-15T05:36:47.097Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -3942,10 +3942,10 @@
       "supplier": "yonex",
       "before": true,
       "after": true,
-      "unavailableSizes": [
-        "ידית 2 (1/4 4)"
-      ],
+      "unavailableSizes": [],
       "supplierSizes": [
+        "G3 - blast blue",
+        "G2 - Blast blue",
         "G3 - Espresso brown"
       ],
       "link": {
@@ -3955,7 +3955,7 @@
       },
       "supplierTitle": "YONEX EZONE 98 305g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4) · מידות שהספק לא מציע בכלל: ידית 2 (1/4 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
