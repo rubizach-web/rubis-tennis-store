@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-12-16T19:08:42.091Z",
+    "startedAt": "2026-12-17T15:22:23.182Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -3911,10 +3911,10 @@
       "before": true,
       "after": true,
       "unavailableSizes": [
-        "ידית 1 (1/8 4)",
-        "ידית 2 (1/4 4)"
+        "ידית 1 (1/8 4)"
       ],
       "supplierSizes": [
+        "1/4 4 - G2",
         "3/8 4 - G3"
       ],
       "link": {
@@ -3924,7 +3924,7 @@
       },
       "supplierTitle": "YONEX EZONE 100L Blast Blue 285g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4), ידית 2 (1/4 4) · מידות שהספק לא מציע בכלל: ידית 1 (1/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3945,8 +3945,7 @@
       "unavailableSizes": [],
       "supplierSizes": [
         "G3 - blast blue",
-        "G2 - Blast blue",
-        "G3 - Espresso brown"
+        "G2 - Blast blue"
       ],
       "link": {
         "ref": "https://www.tennis-online.co.il/product/yonex-ezone-98-blast-blue-305g-8th-gen-unstrung/",
