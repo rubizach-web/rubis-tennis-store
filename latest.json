@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-12-19T14:33:46.871Z",
+    "startedAt": "2026-12-20T14:48:04.012Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -913,15 +913,15 @@
           "score": 0.71
         },
         {
+          "ref": "1414",
+          "url": "https://babolat.co.il/product/1414",
+          "title": "מחבט טניס בבולט 255 גרם Pure Aero S Lite Gen9 Babolat",
+          "score": 0.38
+        },
+        {
           "ref": "1375",
           "url": "https://babolat.co.il/product/1375",
           "title": "מחבט טניס בבולט 300 גרם Pure Aero Gen9 Babolat",
-          "score": 0.32
-        },
-        {
-          "ref": "1419",
-          "url": "https://babolat.co.il/product/1419",
-          "title": "תיק טניס בבולט Backpack Pure Aero 2026 Gen9 Babolat",
           "score": 0.32
         }
       ]
