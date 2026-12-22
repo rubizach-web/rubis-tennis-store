@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-12-21T18:11:03.656Z",
+    "startedAt": "2026-12-22T16:07:35.131Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -1857,10 +1857,10 @@
       "after": true,
       "unavailableSizes": [
         "40",
+        "42",
         "43"
       ],
       "supplierSizes": [
-        "42",
         "44"
       ],
       "link": {
@@ -1870,7 +1870,7 @@
       },
       "supplierTitle": "נעלי טניס YONEX SONICAGE Men White",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 42, 44 · מידות שהספק לא מציע בכלל: 40, 43",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44 · מידות שהספק לא מציע בכלל: 40, 42, 43",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3879,10 +3879,10 @@
       "before": true,
       "after": true,
       "unavailableSizes": [
-        "ידית 1 (1/8 4)"
+        "ידית 1 (1/8 4)",
+        "ידית 2 (1/4 4)"
       ],
       "supplierSizes": [
-        "G2 - Blast blue",
         "G3 - blast blue"
       ],
       "link": {
@@ -3892,7 +3892,7 @@
       },
       "supplierTitle": "YONEX EZONE 100 300g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4) · מידות שהספק לא מציע בכלל: ידית 1 (1/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4) · מידות שהספק לא מציע בכלל: ידית 1 (1/8 4), ידית 2 (1/4 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
