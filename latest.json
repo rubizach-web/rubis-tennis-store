@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-12-22T16:07:35.131Z",
+    "startedAt": "2026-12-23T15:59:41.706Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -2010,11 +2010,10 @@
       "supplier": "wilson",
       "before": true,
       "after": true,
-      "unavailableSizes": [
-        "ידית 2 (1/4 4)"
-      ],
+      "unavailableSizes": [],
       "supplierSizes": [
-        "4 3/8\" (3)"
+        "4 3/8\" (3)",
+        "4 1/4\" (2)"
       ],
       "link": {
         "ref": "40412",
@@ -2023,7 +2022,7 @@
       },
       "supplierTitle": "מחבט טניס | BLADE 98 18X20 V10",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
