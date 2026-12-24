@@ -1,6 +1,6 @@
 {
   "summary": {
-    "startedAt": "2026-12-23T15:59:41.706Z",
+    "startedAt": "2026-12-24T15:54:53.866Z",
     "dryRun": true,
     "total": 215,
     "checked": 113,
@@ -326,11 +326,11 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
-        "40.5"
+        "40.5",
+        "48"
       ],
       "supplierSizes": [
-        "40",
-        "48"
+        "40"
       ],
       "link": {
         "ref": "749",
@@ -339,7 +339,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
       "supplierColor": "Black/Gold",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40, 48 · מידות שהספק לא מציע בכלל: 40.5",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40 · מידות שהספק לא מציע בכלל: 40.5",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -520,10 +520,10 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
-        "42"
+        "42",
+        "44"
       ],
       "supplierSizes": [
-        "44",
         "44.5"
       ],
       "link": {
@@ -533,7 +533,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
       "supplierColor": "Black / White",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44, 44.5 · מידות שהספק לא מציע בכלל: 42",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44.5 · מידות שהספק לא מציע בכלל: 42, 44",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -575,7 +575,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
       "supplierColor": "White / Blue",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 45, 49 · מידות שהספק לא מציע בכלל: 42, 48",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 45, 49 · מידות שהספק לא מציע בכלל: 42, 44, 48",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -6360,13 +6360,6 @@
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
         {
-          "ref": "40908",
-          "url": "https://wilson.co.il/product/roland-garros-2026-team-%d7%aa%d7%99%d7%a7-%d7%92%d7%91/",
-          "title": "תיק גב | ROLAND GARROS 2026 TEAM",
-          "color": "חום",
-          "score": 0.5
-        },
-        {
           "ref": "37951",
           "url": "https://wilson.co.il/product/roland-garros-team-6pk-cream/",
           "title": "תיק טניס | Roland Garros Team 6PK Cream",
@@ -6379,6 +6372,13 @@
           "title": "תיק טניס | Team Backpack",
           "color": "לבן",
           "score": 0.5
+        },
+        {
+          "ref": "40901",
+          "url": "https://wilson.co.il/product/roland-garros-2026-team-%d7%9c-3-%d7%9e%d7%97%d7%91%d7%98%d7%99%d7%9d/",
+          "title": "תיק ל-3 מחבטים | ROLAND GARROS 2026 TEAM",
+          "color": "חום",
+          "score": 0.38
         }
       ]
     },
