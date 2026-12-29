@@ -1,17 +1,17 @@
 {
   "summary": {
-    "startedAt": "2026-10-30T09:00:43.699Z",
+    "startedAt": "2026-12-29T16:46:13.964Z",
     "dryRun": true,
     "total": 215,
-    "checked": 114,
-    "linkedNow": 114,
-    "needsLink": 84,
+    "checked": 113,
+    "linkedNow": 113,
+    "needsLink": 85,
     "unknownSupplier": 6,
     "manual": 11,
     "notFound": 0,
     "errors": 0,
-    "inStock": 118,
-    "outOfStock": 97,
+    "inStock": 112,
+    "outOfStock": 103,
     "writes": 0
   },
   "products": [
@@ -85,12 +85,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-vcore-26-8th-gen/",
           "title": "YONEX VCORE 26 (8th gen.)",
           "score": 1
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-ezone-26-blast-blue-8th-gen/",
-          "url": "https://www.tennis-online.co.il/product/yonex-ezone-26-blast-blue-8th-gen/",
-          "title": "YONEX EZONE 26 Blast Blue (8th gen.)",
-          "score": 0.57
         }
       ]
     },
@@ -332,11 +326,11 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
-        "40.5"
+        "40.5",
+        "48"
       ],
       "supplierSizes": [
-        "40",
-        "48"
+        "40"
       ],
       "link": {
         "ref": "749",
@@ -345,7 +339,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
       "supplierColor": "Black/Gold",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40, 48 · מידות שהספק לא מציע בכלל: 40.5",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40 · מידות שהספק לא מציע בכלל: 40.5",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -368,6 +362,55 @@
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
           "color": "Coral / Gold Fusion",
           "score": 1
+        }
+      ]
+    },
+    {
+      "id": "zcamukbly",
+      "name": "BABOLAT JET MACH 3 AC GIRL LIGTH BLUE",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": true,
+      "after": true,
+      "unavailableSizes": [
+        "37",
+        "40"
+      ],
+      "supplierSizes": [
+        "36.5",
+        "38.5",
+        "39"
+      ],
+      "link": {
+        "ref": "1175",
+        "url": "https://babolat.co.il/product/1175",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+      "supplierColor": "French Blue",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 38.5, 39",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
+          "score": 1
+        },
+        {
+          "ref": "449",
+          "url": "https://babolat.co.il/product/449",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
+          "color": "Blue",
+          "score": 0.65
+        },
+        {
+          "ref": "961",
+          "url": "https://babolat.co.il/product/961",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
+          "color": "French Blue",
+          "score": 0.65
         }
       ]
     },
@@ -404,17 +447,17 @@
           "score": 1
         },
         {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 0.6
-        },
-        {
           "ref": "1173",
           "url": "https://babolat.co.il/product/1173",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
           "color": "Coral / Gold Fusion",
+          "score": 0.6
+        },
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
           "score": 0.6
         }
       ]
@@ -454,17 +497,17 @@
           "score": 1
         },
         {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 0.6
-        },
-        {
           "ref": "1173",
           "url": "https://babolat.co.il/product/1173",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
           "color": "Coral / Gold Fusion",
+          "score": 0.6
+        },
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
           "score": 0.6
         }
       ]
@@ -477,10 +520,10 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
-        "42"
+        "42",
+        "44"
       ],
       "supplierSizes": [
-        "44",
         "44.5"
       ],
       "link": {
@@ -490,7 +533,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
       "supplierColor": "Black / White",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44, 44.5 · מידות שהספק לא מציע בכלל: 42",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44.5 · מידות שהספק לא מציע בכלל: 42, 44",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -532,7 +575,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
       "supplierColor": "White / Blue",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 45, 49 · מידות שהספק לא מציע בכלל: 42, 48",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 45, 49 · מידות שהספק לא מציע בכלל: 42, 44, 48",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -605,11 +648,11 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
+        "41",
+        "42",
         "47"
       ],
       "supplierSizes": [
-        "41",
-        "42",
         "42.5",
         "43",
         "44",
@@ -624,7 +667,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 4 AC Men Gen9 Babolat",
       "supplierColor": "Black / Yellow",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 41, 42, 42.5, 43, 44, 44.5, 45, 46 · מידות שהספק לא מציע בכלל: 47",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 42.5, 43, 44, 44.5, 45, 46 · מידות שהספק לא מציע בכלל: 41, 42, 47",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -729,10 +772,17 @@
           "score": 1
         },
         {
-          "ref": "1516",
-          "url": "https://babolat.co.il/product/1516",
+          "ref": "1569",
+          "url": "https://babolat.co.il/product/1569",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Girl Babolat",
-          "color": "Pink",
+          "color": "Evening Sand",
+          "score": 0.6
+        },
+        {
+          "ref": "1570",
+          "url": "https://babolat.co.il/product/1570",
+          "title": "נעלי טניס בבולט Propulse 3 AC Junior Babolat",
+          "color": "Forever Blue",
           "score": 0.6
         }
       ]
@@ -779,6 +829,13 @@
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
           "color": "Grey / White",
           "score": 1
+        },
+        {
+          "ref": "1574",
+          "url": "https://babolat.co.il/product/1574",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Port Royale",
+          "score": 1
         }
       ]
     },
@@ -819,9 +876,9 @@
           "score": 0.5
         },
         {
-          "ref": "1419",
-          "url": "https://babolat.co.il/product/1419",
-          "title": "תיק טניס בבולט Backpack Pure Aero 2026 Gen9 Babolat",
+          "ref": "1438",
+          "url": "https://babolat.co.il/product/1438",
+          "title": "מחבט טניס בבולט Pure Aero Junior 26 Gen9 Babolat",
           "score": 0.25
         }
       ]
@@ -856,15 +913,15 @@
           "score": 0.71
         },
         {
+          "ref": "1414",
+          "url": "https://babolat.co.il/product/1414",
+          "title": "מחבט טניס בבולט 255 גרם Pure Aero S Lite Gen9 Babolat",
+          "score": 0.38
+        },
+        {
           "ref": "1375",
           "url": "https://babolat.co.il/product/1375",
           "title": "מחבט טניס בבולט 300 גרם Pure Aero Gen9 Babolat",
-          "score": 0.32
-        },
-        {
-          "ref": "1419",
-          "url": "https://babolat.co.il/product/1419",
-          "title": "תיק טניס בבולט Backpack Pure Aero 2026 Gen9 Babolat",
           "score": 0.32
         }
       ]
@@ -988,17 +1045,16 @@
           "score": 1
         },
         {
-          "ref": "1224",
-          "url": "https://babolat.co.il/product/1224",
-          "title": "תיק טניס בבולט Backpack Pure Drive GEN11 Babolat",
-          "color": "Blue",
-          "score": 0.32
+          "ref": "1267",
+          "url": "https://babolat.co.il/product/1267",
+          "title": "מחבט טניס בבולט Pure Drive Junior 25 Gen11 Babolat",
+          "score": 0.25
         },
         {
-          "ref": "935",
-          "url": "https://babolat.co.il/product/935",
-          "title": "מחבט טניס בבולט 305 גרם Pure Aero 98 Babolat",
-          "score": 0.31
+          "ref": "1268",
+          "url": "https://babolat.co.il/product/1268",
+          "title": "מחבט טניס בבולט Pure Drive Junior 25 Gen11 Babolat Light Blue",
+          "score": 0.25
         }
       ]
     },
@@ -1009,9 +1065,10 @@
       "supplier": "babolat",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 0 (4\")"
+      ],
       "supplierSizes": [
-        "0",
         "1",
         "2",
         "3"
@@ -1023,7 +1080,7 @@
       },
       "supplierTitle": "מחבט טניס בבולט 270 גרם Pure Drive Lite Gen11 Babolat",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 0 (4\"), ידית 1 (1/8 4), ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4), ידית 2 (1/4 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -1129,46 +1186,6 @@
       ]
     },
     {
-      "id": "29fbbj16n",
-      "name": "BABOLAT PURE STRIKE 305G GEN 4",
-      "outcome": "linked",
-      "supplier": "babolat",
-      "before": false,
-      "after": true,
-      "unavailableSizes": [],
-      "supplierSizes": [],
-      "link": {
-        "ref": "1356",
-        "url": "https://babolat.co.il/product/1356",
-        "status": "auto"
-      },
-      "supplierTitle": "תיק טניס בבולט Backpack Pure Strike Gen4 Grey Babolat",
-      "supplierColor": "Grey / Neon Red",
-      "detail": "במלאי בבבולט",
-      "linkReason": "התאמה ודאית",
-      "suggestions": [
-        {
-          "ref": "1356",
-          "url": "https://babolat.co.il/product/1356",
-          "title": "תיק טניס בבולט Backpack Pure Strike Gen4 Grey Babolat",
-          "color": "Grey / Neon Red",
-          "score": 0.8
-        },
-        {
-          "ref": "1104",
-          "url": "https://babolat.co.il/product/1104",
-          "title": "מחבט טניס בבולט 305 גרם Pure Strike 16/19 Gen4 2024 Babolat",
-          "score": 0.67
-        },
-        {
-          "ref": "1345",
-          "url": "https://babolat.co.il/product/1345",
-          "title": "מחבט טניס בבולט 305 גרם Pure Strike 16/19 Gen4 Carbon Grey Babolat",
-          "score": 0.67
-        }
-      ]
-    },
-    {
       "id": "six3vcbxx",
       "name": "BABOLAT PURE STRIKE 97 GEN 4",
       "outcome": "linked",
@@ -1268,7 +1285,7 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [],
       "supplierSizes": [],
       "link": {
@@ -1278,7 +1295,7 @@
       },
       "supplierTitle": "תיק טניס | Blade V10 Backpack",
       "supplierColor": "Championship Green (ירוק)",
-      "detail": "במלאי באתר וילסון",
+      "detail": "אזל באתר וילסון",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -1289,15 +1306,9 @@
           "score": 1
         },
         {
-          "ref": "41505",
-          "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d-blade-26-v10/",
-          "title": "מחבט טניס לילדים | Blade 26 v10",
-          "score": 0.5
-        },
-        {
-          "ref": "41214",
-          "url": "https://wilson.co.il/product/blade-104-v10/",
-          "title": "מחבט טניס | Blade 104 V10",
+          "ref": "40436",
+          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-v10-small-duffel/",
+          "title": "תיק טניס | Blade V10 Small Duffel",
           "score": 0.5
         }
       ]
@@ -1310,13 +1321,13 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
-        "36"
+        "36",
+        "2/3 36",
+        "38"
       ],
       "supplierSizes": [
         "34",
-        "⅔36",
         "⅓37",
-        "38",
         "⅔38"
       ],
       "link": {
@@ -1326,7 +1337,7 @@
       },
       "supplierTitle": "נעלי טניס ג'וניור | Junior Rush Pro L",
       "supplierColor": "לבן",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 2/3 36, 1/3 37, 38, 2/3 38",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 1/3 37, 2/3 38",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -1378,16 +1389,16 @@
           "score": 0.83
         },
         {
-          "ref": "1375",
-          "url": "https://babolat.co.il/product/1375",
-          "title": "מחבט טניס בבולט 300 גרם Pure Aero Gen9 Babolat",
-          "score": 0.57
+          "ref": "1417",
+          "url": "https://babolat.co.il/product/1417",
+          "title": "תיק טניס בבולט RH X12 Pure Aero Gen9 2026 Babolat",
+          "score": 0.44
         },
         {
-          "ref": "1438",
-          "url": "https://babolat.co.il/product/1438",
-          "title": "מחבט טניס בבולט Pure Aero Junior 26 Gen9 Babolat",
-          "score": 0.57
+          "ref": "1418",
+          "url": "https://babolat.co.il/product/1418",
+          "title": "תיק טניס בבולט RH X6 Pure Aero Gen9 2026 Babolat",
+          "score": 0.44
         }
       ]
     },
@@ -1457,16 +1468,16 @@
           "score": 1
         },
         {
-          "ref": "1216",
-          "url": "https://babolat.co.il/product/1216",
-          "title": "מחבט טניס בבולט 300 גרם Pure Drive Gen11 Babolat",
-          "score": 0.57
+          "ref": "1222",
+          "url": "https://babolat.co.il/product/1222",
+          "title": "תיק טניס בבולט RH X 12 Pure Drive GEN11 Babolat",
+          "score": 0.5
         },
         {
-          "ref": "1225",
-          "url": "https://babolat.co.il/product/1225",
-          "title": "מחבט טניס בבולט 300 גרם Pure Drive Gen11 + Babolat",
-          "score": 0.57
+          "ref": "1223",
+          "url": "https://babolat.co.il/product/1223",
+          "title": "תיק טניס בבולט RH X 6 Pure Drive GEN11 Babolat",
+          "score": 0.5
         }
       ]
     },
@@ -1533,18 +1544,6 @@
           "url": "https://babolat.co.il/product/1112",
           "title": "תיק טניס בבולט RH X 12 Pure Strike GEN4",
           "score": 0.71
-        },
-        {
-          "ref": "1222",
-          "url": "https://babolat.co.il/product/1222",
-          "title": "תיק טניס בבולט RH X 12 Pure Drive GEN11 Babolat",
-          "score": 0.5
-        },
-        {
-          "ref": "1064",
-          "url": "https://babolat.co.il/product/1064",
-          "title": "תיק טניס בבולט RH X 12 Pure Aero Rafa g2 Babolat",
-          "score": 0.44
         }
       ]
     },
@@ -1612,18 +1611,6 @@
           "url": "https://babolat.co.il/product/1223",
           "title": "תיק טניס בבולט RH X 6 Pure Drive GEN11 Babolat",
           "score": 0.71
-        },
-        {
-          "ref": "1110",
-          "url": "https://babolat.co.il/product/1110",
-          "title": "תיק טניס בבולט RH X 6 Pure Strike GEN4",
-          "score": 0.5
-        },
-        {
-          "ref": "1357",
-          "url": "https://babolat.co.il/product/1357",
-          "title": "תיק טניס בבולט RH X 6 Pure Strike GEN4 Grey",
-          "score": 0.5
         }
       ]
     },
@@ -1654,16 +1641,11 @@
           "score": 0.79
         },
         {
-          "ref": "1223",
-          "url": "https://babolat.co.il/product/1223",
-          "title": "תיק טניס בבולט RH X 6 Pure Drive GEN11 Babolat",
-          "score": 0.5
-        },
-        {
-          "ref": "1418",
-          "url": "https://babolat.co.il/product/1418",
-          "title": "תיק טניס בבולט RH X6 Pure Aero Gen9 2026 Babolat",
-          "score": 0.44
+          "ref": "1357",
+          "url": "https://babolat.co.il/product/1357",
+          "title": "תיק טניס בבולט RH X 6 Pure Strike GEN4 Grey",
+          "color": "Grey / Neon Red",
+          "score": 0.31
         }
       ]
     },
@@ -1770,18 +1752,6 @@
           "url": "https://babolat.co.il/product/1482",
           "title": "תיק טניס בבולט RH X 9 Pure Wimbledon 2026",
           "score": 0.83
-        },
-        {
-          "ref": "1358",
-          "url": "https://babolat.co.il/product/1358",
-          "title": "תיק טניס בבולט RH X 9 Pure Strike GEN4 Grey",
-          "score": 0.5
-        },
-        {
-          "ref": "1522",
-          "url": "https://babolat.co.il/product/1522",
-          "title": "תיק טניס בבולט RH X 9 Pure Drive GEN11 Spectra",
-          "score": 0.44
         }
       ]
     },
@@ -1886,11 +1856,11 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
+        "40",
+        "42",
         "43"
       ],
       "supplierSizes": [
-        "40",
-        "42",
         "44"
       ],
       "link": {
@@ -1900,7 +1870,7 @@
       },
       "supplierTitle": "נעלי טניס YONEX SONICAGE Men White",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40, 42, 44 · מידות שהספק לא מציע בכלל: 43",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44 · מידות שהספק לא מציע בכלל: 40, 42, 43",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2066,13 +2036,6 @@
           "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-blade-98-16x19-v10-%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%9e%d7%95%d7%a7%d7%93%d7%9e%d7%aa/",
           "title": "מחבט טניס | BLADE 98 16X19 V10",
           "score": 0.31
-        },
-        {
-          "ref": "40435",
-          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-v10-backpack/",
-          "title": "תיק טניס | Blade V10 Backpack",
-          "color": "Championship Green (ירוק)",
-          "score": 0.25
         }
       ]
     },
@@ -2083,9 +2046,10 @@
       "supplier": "wilson",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -2095,7 +2059,7 @@
       },
       "supplierTitle": "מחבט טניס | Blade Feel 103",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2115,34 +2079,6 @@
           "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-blade-feel-team-103/",
           "title": "מחבט טניס | Blade Feel Team 103",
           "score": 0.55
-        }
-      ]
-    },
-    {
-      "id": "b7z3nuh2a",
-      "name": "WILSON BLADE SUPER TOUR 15 PK",
-      "outcome": "linked",
-      "supplier": "wilson",
-      "before": false,
-      "after": false,
-      "unavailableSizes": [],
-      "supplierSizes": [],
-      "link": {
-        "ref": "17187",
-        "url": "https://wilson.co.il/product/super-tour-15-pack/",
-        "status": "auto"
-      },
-      "supplierTitle": "תיק טניס | Super Tour 15 Pack",
-      "supplierColor": "כחול",
-      "detail": "אזל באתר וילסון",
-      "linkReason": "התאמה ודאית",
-      "suggestions": [
-        {
-          "ref": "17187",
-          "url": "https://wilson.co.il/product/super-tour-15-pack/",
-          "title": "תיק טניס | Super Tour 15 Pack",
-          "color": "כחול",
-          "score": 0.8
         }
       ]
     },
@@ -2176,16 +2112,15 @@
           "score": 0.67
         },
         {
-          "ref": "40435",
-          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-v10-backpack/",
-          "title": "תיק טניס | Blade V10 Backpack",
-          "color": "Championship Green (ירוק)",
-          "score": 0.35
-        },
-        {
           "ref": "41505",
           "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d-blade-26-v10/",
           "title": "מחבט טניס לילדים | Blade 26 v10",
+          "score": 0.25
+        },
+        {
+          "ref": "41214",
+          "url": "https://wilson.co.il/product/blade-104-v10/",
+          "title": "מחבט טניס | Blade 104 V10",
           "score": 0.25
         }
       ]
@@ -2217,12 +2152,6 @@
           "url": "https://wilson.co.il/product/burn-100-v5/",
           "title": "מחבט טניס | Burn 100 V5",
           "score": 1
-        },
-        {
-          "ref": "36638",
-          "url": "https://wilson.co.il/product/ultra-100-v5-tennis-racket/",
-          "title": "מחבט טניס | Ultra 100 V5 Tennis Racket",
-          "score": 0.67
         }
       ]
     },
@@ -2263,9 +2192,10 @@
       "supplier": "wilson",
       "before": true,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -2275,7 +2205,7 @@
       },
       "supplierTitle": "מחבט טניס | Burn 100S V6",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2349,7 +2279,7 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [],
       "supplierSizes": [],
       "link": {
@@ -2359,7 +2289,7 @@
       },
       "supplierTitle": "מחבט טניס לילדים | Burn Spin Jr 25 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי באתר וילסון",
+      "detail": "אזל באתר וילסון",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2367,18 +2297,6 @@
           "url": "https://wilson.co.il/product/burn-spin-jr-25-tennis-racket-wr171610u/",
           "title": "מחבט טניס לילדים | Burn Spin Jr 25 Tennis Racket",
           "score": 1
-        },
-        {
-          "ref": "38845",
-          "url": "https://wilson.co.il/product/slam-jr-25-tennis-racket/",
-          "title": "מחבט טניס לילדים | Slam Jr 25 Tennis Racket",
-          "score": 0.4
-        },
-        {
-          "ref": "35576",
-          "url": "https://wilson.co.il/product/intrigue-jr-25-tennis-racket-wr180310u/",
-          "title": "מחבט טניס לילדים | Intrigue Jr 25 Tennis Racket",
-          "score": 0.4
         }
       ]
     },
@@ -2406,18 +2324,6 @@
           "url": "https://wilson.co.il/product/burn-spin-jr-26-tennis-racket-wr171510u/",
           "title": "מחבט טניס לילדים | Burn Spin Jr 26 Tennis Racket",
           "score": 1
-        },
-        {
-          "ref": "41505",
-          "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d-blade-26-v10/",
-          "title": "מחבט טניס לילדים | Blade 26 v10",
-          "score": 0.29
-        },
-        {
-          "ref": "37930",
-          "url": "https://wilson.co.il/product/ultra-26-v5-tennis-racket/",
-          "title": "מחבט טניס | Ultra 26 V5 Tennis Racket",
-          "score": 0.29
         }
       ]
     },
@@ -2584,9 +2490,7 @@
       "unavailableSizes": [
         "ידית 3 (3/8 4)"
       ],
-      "supplierSizes": [
-        "4 1/4\" (2)"
-      ],
+      "supplierSizes": [],
       "link": {
         "ref": "39783",
         "url": "https://wilson.co.il/product/clash-100-v3-reverse-tennis-racket/",
@@ -2660,14 +2564,13 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [
         "ידית 1 (1/8 4)",
+        "ידית 2 (1/4 4)",
         "ידית 3 (3/8 4)"
       ],
-      "supplierSizes": [
-        "4 1/4\" (2)"
-      ],
+      "supplierSizes": [],
       "link": {
         "ref": "39786",
         "url": "https://wilson.co.il/product/clash-100l-v3-reverse-tennis-racket/",
@@ -2675,7 +2578,7 @@
       },
       "supplierTitle": "מחבט טניס | Clash 100L V3 Reverse",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4)",
+      "detail": "אף אחת מהמידות שלך לא זמינה אצל הספק",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2814,9 +2717,10 @@
       "supplier": "wilson",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -2826,7 +2730,7 @@
       },
       "supplierTitle": "מחבט טניס | CLASH Team 103 V3.0",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2845,16 +2749,16 @@
       "before": true,
       "after": true,
       "unavailableSizes": [
+        "1/3 37",
         "38",
+        "2/3 38",
         "1/3 39",
         "40",
         "2/3 40"
       ],
       "supplierSizes": [
         "36",
-        "⅔36",
-        "⅓37",
-        "⅔38"
+        "⅔36"
       ],
       "link": {
         "ref": "39981",
@@ -2863,7 +2767,7 @@
       },
       "supplierTitle": "נעלי טניס לנשים | Intrigue Pro",
       "supplierColor": "לבן",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 36, 2/3 36, 1/3 37, 2/3 38",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 36, 2/3 36",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3092,20 +2996,6 @@
           "url": "https://wilson.co.il/product/pro-staff-backpack/",
           "title": "תיק טניס | Pro Staff Backpack",
           "score": 1
-        },
-        {
-          "ref": "17023",
-          "url": "https://wilson.co.il/product/bumper-and-grommet-set-for-pro-staff-97-v13-tennis-racket/",
-          "title": "מגן לראש מחבט | Bumper And Grommet Set For Pro Staff 97 V13",
-          "color": "שחור",
-          "score": 0.32
-        },
-        {
-          "ref": "30948",
-          "url": "https://wilson.co.il/product/rush-pro-4-0-bla/",
-          "title": "נעלי טניס לגברים | Rush Pro 4.0 Bla",
-          "color": "שחור",
-          "score": 0.29
         }
       ]
     },
@@ -3158,14 +3048,13 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [
         "ידית 1 (1/8 4)",
+        "ידית 2 (1/4 4)",
         "ידית 3 (3/8 4)"
       ],
-      "supplierSizes": [
-        "4 1/4\" (2)"
-      ],
+      "supplierSizes": [],
       "link": {
         "ref": "31636",
         "url": "https://wilson.co.il/product/rf-01/",
@@ -3173,7 +3062,7 @@
       },
       "supplierTitle": "מחבט טניס | RF 01 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4)",
+      "detail": "אף אחת מהמידות שלך לא זמינה אצל הספק",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3277,7 +3166,7 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": true,
-      "after": true,
+      "after": false,
       "unavailableSizes": [],
       "supplierSizes": [],
       "link": {
@@ -3287,7 +3176,7 @@
       },
       "supplierTitle": "תיק טניס | RF BACKPACK BLACK",
       "supplierColor": null,
-      "detail": "במלאי באתר וילסון",
+      "detail": "אזל באתר וילסון",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3295,12 +3184,6 @@
           "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-100-v9-tennis-racket/",
           "title": "תיק טניס | RF BACKPACK BLACK",
           "score": 1
-        },
-        {
-          "ref": "33035",
-          "url": "https://wilson.co.il/product/%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%9c%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-rf-racquet-cover-black/",
-          "title": "כיסוי למחבט טניס | Rf Racquet Cover Black",
-          "score": 0.35
         },
         {
           "ref": "32825",
@@ -3336,12 +3219,6 @@
           "title": "תיק טניס | Rf Tournament Racket Bag 9 Pack",
           "color": "שחור",
           "score": 1
-        },
-        {
-          "ref": "43072",
-          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-defyer-v1-racket-bag-9pk-rd/",
-          "title": "תיק טניס | Defyer V1 Racket Bag 9PK RD",
-          "score": 0.25
         }
       ]
     },
@@ -3542,13 +3419,7 @@
           "ref": "35761",
           "url": "https://wilson.co.il/product/super-tour-wilson-red-backpack-wr8036901/",
           "title": "תיק טניס | Super Tour WILSON Red Backpack",
-          "score": 0.75
-        },
-        {
-          "ref": "34806",
-          "url": "https://wilson.co.il/product/super-tour-backpack-clash-v3/",
-          "title": "תיק טניס | Super Tour Backpack Clash V3",
-          "score": 0.43
+          "score": 0.45
         }
       ]
     },
@@ -3655,15 +3526,16 @@
           "score": 1
         },
         {
-          "ref": "28893",
-          "url": "https://wilson.co.il/product/shift-super-tour-backpack/",
-          "title": "תיק טניס | Shift Super Tour Backpack",
-          "score": 0.75
-        },
-        {
           "ref": "17183",
           "url": "https://wilson.co.il/product/super-tour-9-pack-red/",
           "title": "תיק טניס | Super Tour 9 Pack Red",
+          "color": "אדום",
+          "score": 0.55
+        },
+        {
+          "ref": "15073",
+          "url": "https://wilson.co.il/product/super-tour-6-pack-bag/",
+          "title": "תיק טניס | Super Tour 6 Pack Bag",
           "color": "אדום",
           "score": 0.55
         }
@@ -3771,10 +3643,11 @@
           "score": 0.42
         },
         {
-          "ref": "39356",
-          "url": "https://wilson.co.il/product/ultra-v5-tour-backpack/",
-          "title": "תיק טניס | Ultra V5 Tour Backpack",
-          "score": 0.4
+          "ref": "36666",
+          "url": "https://wilson.co.il/product/tour-red-padel-bag/",
+          "title": "תיק פאדל | Tour Red Padel Bag",
+          "color": "אדום",
+          "score": 0.25
         }
       ]
     },
@@ -3785,9 +3658,10 @@
       "supplier": "wilson",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -3797,7 +3671,7 @@
       },
       "supplierTitle": "מחבט טניס | Ultra 100 V5 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3805,12 +3679,6 @@
           "url": "https://wilson.co.il/product/ultra-100-v5-tennis-racket/",
           "title": "מחבט טניס | Ultra 100 V5 Tennis Racket",
           "score": 1
-        },
-        {
-          "ref": "25673",
-          "url": "https://wilson.co.il/product/burn-100-v5/",
-          "title": "מחבט טניס | Burn 100 V5",
-          "score": 0.67
         }
       ]
     },
@@ -3825,7 +3693,6 @@
         "ידית 3 (3/8 4)"
       ],
       "supplierSizes": [
-        "4\" (0)",
         "4 1/8\" (1)",
         "4 1/4\" (2)"
       ],
@@ -3853,7 +3720,7 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": true,
-      "after": true,
+      "after": false,
       "unavailableSizes": [],
       "supplierSizes": [],
       "link": {
@@ -3863,7 +3730,7 @@
       },
       "supplierTitle": "מחבט טניס | Ultra 25 V5 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי באתר וילסון",
+      "detail": "אזל באתר וילסון",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3939,10 +3806,11 @@
       "supplier": "wilson",
       "before": true,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
         "4 1/8\" (1)",
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -3952,7 +3820,7 @@
       },
       "supplierTitle": "מחבט טניס | Ultra Team V5 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4), ידית 3 (3/8 4), ידית 2 (1/4 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -4010,11 +3878,11 @@
       "before": true,
       "after": true,
       "unavailableSizes": [
-        "ידית 2 (1/4 4)",
-        "ידית 3 (3/8 4)"
+        "ידית 1 (1/8 4)",
+        "ידית 2 (1/4 4)"
       ],
       "supplierSizes": [
-        "G1 - Blast blue"
+        "G3 - blast blue"
       ],
       "link": {
         "ref": "https://www.tennis-online.co.il/product/yonex-ezone-100-blast-blue-300g-8th-gen-unstrung/",
@@ -4023,7 +3891,7 @@
       },
       "supplierTitle": "YONEX EZONE 100 300g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4) · מידות שהספק לא מציע בכלל: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4) · מידות שהספק לא מציע בכלל: ידית 1 (1/8 4), ידית 2 (1/4 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -4031,18 +3899,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-ezone-100-blast-blue-300g-8th-gen-unstrung/",
           "title": "YONEX EZONE 100 300g (8th gen.) Unstrung",
           "score": 0.78
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-percept-100/",
-          "url": "https://www.tennis-online.co.il/product/yonex-percept-100/",
-          "title": "YONEX PERCEPT 100 300g Unstrung",
-          "score": 0.57
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-vcore-100-300g-8th-gen-unstrung/",
-          "url": "https://www.tennis-online.co.il/product/yonex-vcore-100-300g-8th-gen-unstrung/",
-          "title": "YONEX VCORE 100 300g (8th gen.) Unstrung",
-          "score": 0.44
         }
       ]
     },
@@ -4054,10 +3910,10 @@
       "before": true,
       "after": true,
       "unavailableSizes": [
-        "ידית 1 (1/8 4)",
-        "ידית 2 (1/4 4)"
+        "ידית 1 (1/8 4)"
       ],
       "supplierSizes": [
+        "1/4 4 - G2",
         "3/8 4 - G3"
       ],
       "link": {
@@ -4067,7 +3923,7 @@
       },
       "supplierTitle": "YONEX EZONE 100L Blast Blue 285g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4), ידית 2 (1/4 4) · מידות שהספק לא מציע בכלל: ידית 1 (1/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -4084,12 +3940,12 @@
       "outcome": "linked",
       "supplier": "yonex",
       "before": true,
-      "after": false,
-      "unavailableSizes": [
-        "ידית 2 (1/4 4)",
-        "ידית 3 (3/8 4)"
+      "after": true,
+      "unavailableSizes": [],
+      "supplierSizes": [
+        "G3 - blast blue",
+        "G2 - Blast blue"
       ],
-      "supplierSizes": [],
       "link": {
         "ref": "https://www.tennis-online.co.il/product/yonex-ezone-98-blast-blue-305g-8th-gen-unstrung/",
         "url": "https://www.tennis-online.co.il/product/yonex-ezone-98-blast-blue-305g-8th-gen-unstrung/",
@@ -4097,7 +3953,7 @@
       },
       "supplierTitle": "YONEX EZONE 98 305g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "אף אחת מהמידות שלך לא זמינה אצל הספק · מידות שהספק לא מציע בכלל: ידית 2 (1/4 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -4105,18 +3961,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-ezone-98-blast-blue-305g-8th-gen-unstrung/",
           "title": "YONEX EZONE 98 305g (8th gen.) Unstrung",
           "score": 0.78
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-vcore-98-305g-8th-gen-unstrung/",
-          "url": "https://www.tennis-online.co.il/product/yonex-vcore-98-305g-8th-gen-unstrung/",
-          "title": "YONEX VCORE 98 305g (8th gen.) Unstrung",
-          "score": 0.44
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-vcore-98-305g-7th-gen-unstrung/",
-          "url": "https://www.tennis-online.co.il/product/yonex-vcore-98-305g-7th-gen-unstrung/",
-          "title": "YONEX VCORE 98 305g (7th gen.) Unstrung",
-          "score": 0.44
         }
       ]
     },
@@ -4153,12 +3997,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-percept-100/",
           "title": "YONEX PERCEPT 100 300g Unstrung",
           "score": 0.83
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-vcore-100-300g-8th-gen-unstrung/",
-          "url": "https://www.tennis-online.co.il/product/yonex-vcore-100-300g-8th-gen-unstrung/",
-          "title": "YONEX VCORE 100 300g (8th gen.) Unstrung",
-          "score": 0.44
         }
       ]
     },
@@ -4194,13 +4032,7 @@
           "ref": "https://www.tennis-online.co.il/product/yonex-muse-100l-280g-unstrung/",
           "url": "https://www.tennis-online.co.il/product/yonex-muse-100l-280g-unstrung/",
           "title": "YONEX MUSE 100L 280g Unstrung",
-          "score": 0.57
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-vcore-100l-285g-8th-gen-unstrung/",
-          "url": "https://www.tennis-online.co.il/product/yonex-vcore-100l-285g-8th-gen-unstrung/",
-          "title": "YONEX VCORE 100L 280g (8th gen.) Unstrung",
-          "score": 0.44
+          "score": 0.27
         }
       ]
     },
@@ -4351,18 +4183,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-vcore-100-300g-8th-gen-unstrung/",
           "title": "YONEX VCORE 100 300g (8th gen.) Unstrung",
           "score": 1
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-ezone-100-blast-blue-300g-8th-gen-unstrung/",
-          "url": "https://www.tennis-online.co.il/product/yonex-ezone-100-blast-blue-300g-8th-gen-unstrung/",
-          "title": "YONEX EZONE 100 300g (8th gen.) Unstrung",
-          "score": 0.75
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-percept-100/",
-          "url": "https://www.tennis-online.co.il/product/yonex-percept-100/",
-          "title": "YONEX PERCEPT 100 300g Unstrung",
-          "score": 0.25
         }
       ]
     },
@@ -4393,12 +4213,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-vcore-100l-285g-8th-gen-unstrung/",
           "title": "YONEX VCORE 100L 280g (8th gen.) Unstrung",
           "score": 1
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-muse-100l-280g-unstrung/",
-          "url": "https://www.tennis-online.co.il/product/yonex-muse-100l-280g-unstrung/",
-          "title": "YONEX MUSE 100L 280g Unstrung",
-          "score": 0.25
         }
       ]
     },
@@ -4429,12 +4243,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-vcore-98-305g-8th-gen-unstrung/",
           "title": "YONEX VCORE 98 305g (8th gen.) Unstrung",
           "score": 1
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-ezone-98-blast-blue-305g-8th-gen-unstrung/",
-          "url": "https://www.tennis-online.co.il/product/yonex-ezone-98-blast-blue-305g-8th-gen-unstrung/",
-          "title": "YONEX EZONE 98 305g (8th gen.) Unstrung",
-          "score": 0.75
         },
         {
           "ref": "https://www.tennis-online.co.il/product/yonex-vcore-98-305g-7th-gen-unstrung/",
@@ -4682,18 +4490,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-vcore-25-8th-gen/",
           "title": "YONEX VCORE 25 (8th gen.)",
           "score": 0.5
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-ezone-junior-25/",
-          "url": "https://www.tennis-online.co.il/product/yonex-ezone-junior-25/",
-          "title": "YONEX EZONE JUNIOR 25",
-          "score": 0.4
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-ezone-25/",
-          "url": "https://www.tennis-online.co.il/product/yonex-ezone-25/",
-          "title": "YONEX EZONE 25 Graphite (7th gen.)",
-          "score": 0.25
         }
       ]
     },
@@ -4713,6 +4509,13 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
+          "ref": "1570",
+          "url": "https://babolat.co.il/product/1570",
+          "title": "נעלי טניס בבולט Propulse 3 AC Junior Babolat",
+          "color": "Forever Blue",
+          "score": 1
+        },
+        {
           "ref": "1346",
           "url": "https://babolat.co.il/product/1346",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
@@ -4724,13 +4527,6 @@
           "url": "https://babolat.co.il/product/1347",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
           "color": "Blue / White",
-          "score": 1
-        },
-        {
-          "ref": "1383",
-          "url": "https://babolat.co.il/product/1383",
-          "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
-          "color": "Black / Blue",
           "score": 1
         }
       ]
@@ -4794,37 +4590,6 @@
           "score": 1
         },
         {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "zcamukbly",
-      "name": "BABOLAT JET MACH 3 AC GIRL LIGTH BLUE",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": true,
-      "after": true,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 1
-        },
-        {
           "ref": "1175",
           "url": "https://babolat.co.il/product/1175",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
@@ -4849,13 +4614,6 @@
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
         {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 0.6
-        },
-        {
           "ref": "1173",
           "url": "https://babolat.co.il/product/1173",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
@@ -4867,6 +4625,13 @@
           "url": "https://babolat.co.il/product/1175",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
           "color": "French Blue",
+          "score": 0.6
+        },
+        {
+          "ref": "1372",
+          "url": "https://babolat.co.il/product/1372",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "Red",
           "score": 0.6
         }
       ]
@@ -4886,13 +4651,6 @@
       "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
-        {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 1
-        },
         {
           "ref": "1175",
           "url": "https://babolat.co.il/product/1175",
@@ -5189,6 +4947,13 @@
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
           "color": "Grey / White",
           "score": 1
+        },
+        {
+          "ref": "1574",
+          "url": "https://babolat.co.il/product/1574",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Port Royale",
+          "score": 1
         }
       ]
     },
@@ -5252,15 +5017,15 @@
           "score": 0.5
         },
         {
-          "ref": "1419",
-          "url": "https://babolat.co.il/product/1419",
-          "title": "תיק טניס בבולט Backpack Pure Aero 2026 Gen9 Babolat",
-          "score": 0.25
-        },
-        {
           "ref": "1438",
           "url": "https://babolat.co.il/product/1438",
           "title": "מחבט טניס בבולט Pure Aero Junior 26 Gen9 Babolat",
+          "score": 0.25
+        },
+        {
+          "ref": "1439",
+          "url": "https://babolat.co.il/product/1439",
+          "title": "מחבט טניס בבולט Pure Aero Junior 25 Gen9 Babolat",
           "score": 0.25
         }
       ]
@@ -5354,6 +5119,41 @@
           "ref": "1352",
           "url": "https://babolat.co.il/product/1352",
           "title": "מחבט טניס בבולט 305 גרם Pure Strike 100 16/20 Gen4 Grey Babolat",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "id": "29fbbj16n",
+      "name": "BABOLAT PURE STRIKE 305G GEN 4",
+      "outcome": "needs_link",
+      "supplier": "babolat",
+      "before": false,
+      "after": false,
+      "unavailableSizes": [],
+      "supplierSizes": null,
+      "link": null,
+      "supplierTitle": null,
+      "supplierColor": null,
+      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
+      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
+      "suggestions": [
+        {
+          "ref": "1104",
+          "url": "https://babolat.co.il/product/1104",
+          "title": "מחבט טניס בבולט 305 גרם Pure Strike 16/19 Gen4 2024 Babolat",
+          "score": 0.67
+        },
+        {
+          "ref": "1345",
+          "url": "https://babolat.co.il/product/1345",
+          "title": "מחבט טניס בבולט 305 גרם Pure Strike 16/19 Gen4 Carbon Grey Babolat",
+          "score": 0.67
+        },
+        {
+          "ref": "1211",
+          "url": "https://babolat.co.il/product/1211",
+          "title": "מחבט טניס בבולט Evo Strike Gen4 Babolat",
           "score": 0.6
         }
       ]
@@ -5546,16 +5346,9 @@
       "link": null,
       "supplierTitle": null,
       "supplierColor": null,
-      "detail": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "35761",
-          "url": "https://wilson.co.il/product/super-tour-wilson-red-backpack-wr8036901/",
-          "title": "תיק טניס | Super Tour WILSON Red Backpack",
-          "score": 0.25
-        }
-      ]
+      "detail": "לא נמצא מוצר דומה אצל הספק. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
+      "linkReason": "לא נמצא מוצר דומה אצל הספק",
+      "suggestions": []
     },
     {
       "id": "5o2gry0te",
@@ -5821,13 +5614,6 @@
           "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-blade-98-16x19-v10-%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%9e%d7%95%d7%a7%d7%93%d7%9e%d7%aa/",
           "title": "מחבט טניס | BLADE 98 16X19 V10",
           "score": 0.31
-        },
-        {
-          "ref": "40435",
-          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-v10-backpack/",
-          "title": "תיק טניס | Blade V10 Backpack",
-          "color": "Championship Green (ירוק)",
-          "score": 0.25
         }
       ]
     },
@@ -5867,13 +5653,6 @@
           "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-blade-98-16x19-v10-%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%9e%d7%95%d7%a7%d7%93%d7%9e%d7%aa/",
           "title": "מחבט טניס | BLADE 98 16X19 V10",
           "score": 0.31
-        },
-        {
-          "ref": "40435",
-          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-v10-backpack/",
-          "title": "תיק טניס | Blade V10 Backpack",
-          "color": "Championship Green (ירוק)",
-          "score": 0.25
         }
       ]
     },
@@ -5897,13 +5676,6 @@
           "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-blade-98-16x19-v10-%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%9e%d7%95%d7%a7%d7%93%d7%9e%d7%aa/",
           "title": "מחבט טניס | BLADE 98 16X19 V10",
           "score": 0.31
-        },
-        {
-          "ref": "40435",
-          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-v10-backpack/",
-          "title": "תיק טניס | Blade V10 Backpack",
-          "color": "Championship Green (ירוק)",
-          "score": 0.25
         }
       ]
     },
@@ -5981,13 +5753,6 @@
           "url": "https://wilson.co.il/product/%d7%9e%d7%97%d7%91%d7%98-%d7%98%d7%a0%d7%99%d7%a1-blade-98-16x19-v10-%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%9e%d7%95%d7%a7%d7%93%d7%9e%d7%aa/",
           "title": "מחבט טניס | BLADE 98 16X19 V10",
           "score": 0.71
-        },
-        {
-          "ref": "40435",
-          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-v10-backpack/",
-          "title": "תיק טניס | Blade V10 Backpack",
-          "color": "Championship Green (ירוק)",
-          "score": 0.25
         }
       ]
     },
@@ -6068,6 +5833,30 @@
           "url": "https://wilson.co.il/product/blade-feel-103-197610/",
           "title": "מחבט טניס | Blade Feel 103",
           "score": 0.55
+        }
+      ]
+    },
+    {
+      "id": "b7z3nuh2a",
+      "name": "WILSON BLADE SUPER TOUR 15 PK",
+      "outcome": "needs_link",
+      "supplier": "wilson",
+      "before": false,
+      "after": false,
+      "unavailableSizes": [],
+      "supplierSizes": null,
+      "link": null,
+      "supplierTitle": null,
+      "supplierColor": null,
+      "detail": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
+      "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
+      "suggestions": [
+        {
+          "ref": "17187",
+          "url": "https://wilson.co.il/product/super-tour-15-pack/",
+          "title": "תיק טניס | Super Tour 15 Pack",
+          "color": "כחול",
+          "score": 0.5
         }
       ]
     },
@@ -6214,16 +6003,9 @@
       "link": null,
       "supplierTitle": null,
       "supplierColor": null,
-      "detail": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "33688",
-          "url": "https://wilson.co.il/product/%d7%aa%d7%99%d7%a7-%d7%98%d7%a0%d7%99%d7%a1-blade-100-v9-tennis-racket/",
-          "title": "תיק טניס | RF BACKPACK BLACK",
-          "score": 0.33
-        }
-      ]
+      "detail": "לא נמצא מוצר דומה אצל הספק. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
+      "linkReason": "לא נמצא מוצר דומה אצל הספק",
+      "suggestions": []
     },
     {
       "id": "hqnm3cdfa",
@@ -6295,22 +6077,9 @@
       "link": null,
       "supplierTitle": null,
       "supplierColor": null,
-      "detail": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "24559",
-          "url": "https://wilson.co.il/product/pro-staff-97ul-v14/",
-          "title": "מחבט טניס | Pro Staff 97UL V14",
-          "score": 0.25
-        },
-        {
-          "ref": "24554",
-          "url": "https://wilson.co.il/product/pro-staff-97l-v14/",
-          "title": "מחבט טניס | Pro Staff 97L V14",
-          "score": 0.25
-        }
-      ]
+      "detail": "לא נמצא מוצר דומה אצל הספק. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
+      "linkReason": "לא נמצא מוצר דומה אצל הספק",
+      "suggestions": []
     },
     {
       "id": "k1srgbzln",
@@ -6591,23 +6360,25 @@
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
         {
-          "ref": "40908",
-          "url": "https://wilson.co.il/product/roland-garros-2026-team-%d7%aa%d7%99%d7%a7-%d7%92%d7%91/",
-          "title": "תיק גב | ROLAND GARROS 2026 TEAM",
+          "ref": "37951",
+          "url": "https://wilson.co.il/product/roland-garros-team-6pk-cream/",
+          "title": "תיק טניס | Roland Garros Team 6PK Cream",
+          "color": "לבן",
+          "score": 0.5
+        },
+        {
+          "ref": "37949",
+          "url": "https://wilson.co.il/product/team-backpack-8040003/",
+          "title": "תיק טניס | Team Backpack",
+          "color": "לבן",
+          "score": 0.5
+        },
+        {
+          "ref": "40901",
+          "url": "https://wilson.co.il/product/roland-garros-2026-team-%d7%9c-3-%d7%9e%d7%97%d7%91%d7%98%d7%99%d7%9d/",
+          "title": "תיק ל-3 מחבטים | ROLAND GARROS 2026 TEAM",
           "color": "חום",
-          "score": 0.5
-        },
-        {
-          "ref": "39432",
-          "url": "https://wilson.co.il/product/roland-garros-team-102-192910/",
-          "title": "מחבט טניס | Roland Garros Team 102",
-          "score": 0.5
-        },
-        {
-          "ref": "38480",
-          "url": "https://wilson.co.il/product/roland-garros-team-102-168610/",
-          "title": "מחבט טניס | Roland Garros Team 102",
-          "score": 0.5
+          "score": 0.38
         }
       ]
     },
@@ -6803,12 +6574,6 @@
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
         {
-          "ref": "https://www.tennis-online.co.il/product/yonex-club-backpack-2522-red/",
-          "url": "https://www.tennis-online.co.il/product/yonex-club-backpack-2522-red/",
-          "title": "תיק גב טניס YONEX CLUB backpack 2522 red",
-          "score": 0.55
-        },
-        {
           "ref": "https://www.tennis-online.co.il/product/yonex-club-line-backpack-26l/",
           "url": "https://www.tennis-online.co.il/product/yonex-club-line-backpack-26l/",
           "title": "תיק גב טניס לילדים YONEX CLUB Line backpack 26L",
@@ -6877,12 +6642,6 @@
           "url": "https://www.tennis-online.co.il/product/yonex-ezone-junior-26/",
           "title": "YONEX EZONE JUNIOR 26",
           "score": 0.75
-        },
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-vcore-26-8th-gen/",
-          "url": "https://www.tennis-online.co.il/product/yonex-vcore-26-8th-gen/",
-          "title": "YONEX VCORE 26 (8th gen.)",
-          "score": 0.29
         }
       ]
     },
@@ -7100,22 +6859,22 @@
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
         {
-          "ref": "39435",
-          "url": "https://wilson.co.il/product/roland-garros-triumph-19311/",
-          "title": "מחבט טניס | Roland Garros Triumph",
-          "score": 0.4
+          "ref": "15688",
+          "url": "https://wilson.co.il/product/roland-garros-dampener-yellow/",
+          "title": "בולם זעזועים | Roland Garros Dampener Yellow",
+          "score": 0.29
         },
         {
-          "ref": "35595",
-          "url": "https://wilson.co.il/product/roland-garros-equipe-tennis-racket-wr168510u1/",
-          "title": "מחבט טניס | Roland-Garros Equipe Tennis Racket",
-          "score": 0.4
+          "ref": "13452",
+          "url": "https://wilson.co.il/product/tennis-cover-full-generic/",
+          "title": "כיסוי למחבט טניס | Tennis Cover Full Generic",
+          "score": 0.29
         },
         {
-          "ref": "34178",
-          "url": "https://wilson.co.il/product/roland-garros-triumph-3/",
-          "title": "מחבט טניס | Roland Garros Triumph",
-          "score": 0.4
+          "ref": "35737",
+          "url": "https://wilson.co.il/product/wilson-rolawr8403901001nd-garros-eiffel-tower-dampener/",
+          "title": "בולם זעזועים | Wilson Roland Garros Eiffel Tower Dampener",
+          "score": 0.22
         }
       ]
     },
@@ -7163,16 +6922,9 @@
       "link": null,
       "supplierTitle": null,
       "supplierColor": null,
-      "detail": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "35674",
-          "url": "https://wilson.co.il/product/burn-spin-jr-24-tns-rkt-wr187110/",
-          "title": "מחבט טניס לילדים | BURN SPIN JR 24 TNS RKT",
-          "score": 0.22
-        }
-      ]
+      "detail": "לא נמצא מוצר דומה אצל הספק. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
+      "linkReason": "לא נמצא מוצר דומה אצל הספק",
+      "suggestions": []
     },
     {
       "id": "jatvrturh",
