@@ -1,17 +1,17 @@
 {
   "summary": {
-    "startedAt": "2026-11-02T09:39:20.646Z",
+    "startedAt": "2027-01-02T15:44:13.794Z",
     "dryRun": true,
     "total": 215,
-    "checked": 112,
-    "linkedNow": 112,
-    "needsLink": 86,
+    "checked": 113,
+    "linkedNow": 113,
+    "needsLink": 85,
     "unknownSupplier": 6,
     "manual": 11,
     "notFound": 0,
     "errors": 0,
-    "inStock": 117,
-    "outOfStock": 98,
+    "inStock": 112,
+    "outOfStock": 103,
     "writes": 0
   },
   "products": [
@@ -326,11 +326,11 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
-        "40.5"
+        "40.5",
+        "48"
       ],
       "supplierSizes": [
-        "40",
-        "48"
+        "40"
       ],
       "link": {
         "ref": "749",
@@ -339,7 +339,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
       "supplierColor": "Black/Gold",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40, 48 · מידות שהספק לא מציע בכלל: 40.5",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40 · מידות שהספק לא מציע בכלל: 40.5",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -362,6 +362,55 @@
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
           "color": "Coral / Gold Fusion",
           "score": 1
+        }
+      ]
+    },
+    {
+      "id": "zcamukbly",
+      "name": "BABOLAT JET MACH 3 AC GIRL LIGTH BLUE",
+      "outcome": "linked",
+      "supplier": "babolat",
+      "before": true,
+      "after": true,
+      "unavailableSizes": [
+        "37",
+        "40"
+      ],
+      "supplierSizes": [
+        "36.5",
+        "38.5",
+        "39"
+      ],
+      "link": {
+        "ref": "1175",
+        "url": "https://babolat.co.il/product/1175",
+        "status": "auto"
+      },
+      "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+      "supplierColor": "French Blue",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 38.5, 39",
+      "linkReason": "התאמה ודאית",
+      "suggestions": [
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
+          "score": 1
+        },
+        {
+          "ref": "449",
+          "url": "https://babolat.co.il/product/449",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Men Babolat",
+          "color": "Blue",
+          "score": 0.65
+        },
+        {
+          "ref": "961",
+          "url": "https://babolat.co.il/product/961",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Women Babolat",
+          "color": "French Blue",
+          "score": 0.65
         }
       ]
     },
@@ -398,17 +447,17 @@
           "score": 1
         },
         {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 0.6
-        },
-        {
           "ref": "1173",
           "url": "https://babolat.co.il/product/1173",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
           "color": "Coral / Gold Fusion",
+          "score": 0.6
+        },
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
           "score": 0.6
         }
       ]
@@ -448,17 +497,17 @@
           "score": 1
         },
         {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 0.6
-        },
-        {
           "ref": "1173",
           "url": "https://babolat.co.il/product/1173",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
           "color": "Coral / Gold Fusion",
+          "score": 0.6
+        },
+        {
+          "ref": "1175",
+          "url": "https://babolat.co.il/product/1175",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "French Blue",
           "score": 0.6
         }
       ]
@@ -471,10 +520,10 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
-        "42"
+        "42",
+        "44"
       ],
       "supplierSizes": [
-        "44",
         "44.5"
       ],
       "link": {
@@ -484,7 +533,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
       "supplierColor": "Black / White",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44, 44.5 · מידות שהספק לא מציע בכלל: 42",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44.5 · מידות שהספק לא מציע בכלל: 42, 44",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -526,7 +575,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 3 AC Men WIDE Babolat",
       "supplierColor": "White / Blue",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 45, 49 · מידות שהספק לא מציע בכלל: 42, 48",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 45, 49 · מידות שהספק לא מציע בכלל: 42, 44, 48",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -599,11 +648,11 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
+        "41",
+        "42",
         "47"
       ],
       "supplierSizes": [
-        "41",
-        "42",
         "42.5",
         "43",
         "44",
@@ -618,7 +667,7 @@
       },
       "supplierTitle": "נעלי טניס בבולט Jet Mach 4 AC Men Gen9 Babolat",
       "supplierColor": "Black / Yellow",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 41, 42, 42.5, 43, 44, 44.5, 45, 46 · מידות שהספק לא מציע בכלל: 47",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 42.5, 43, 44, 44.5, 45, 46 · מידות שהספק לא מציע בכלל: 41, 42, 47",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -723,10 +772,17 @@
           "score": 1
         },
         {
-          "ref": "1516",
-          "url": "https://babolat.co.il/product/1516",
+          "ref": "1569",
+          "url": "https://babolat.co.il/product/1569",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Girl Babolat",
-          "color": "Pink",
+          "color": "Evening Sand",
+          "score": 0.6
+        },
+        {
+          "ref": "1570",
+          "url": "https://babolat.co.il/product/1570",
+          "title": "נעלי טניס בבולט Propulse 3 AC Junior Babolat",
+          "color": "Forever Blue",
           "score": 0.6
         }
       ]
@@ -772,6 +828,13 @@
           "url": "https://babolat.co.il/product/1298",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
           "color": "Grey / White",
+          "score": 1
+        },
+        {
+          "ref": "1574",
+          "url": "https://babolat.co.il/product/1574",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Port Royale",
           "score": 1
         }
       ]
@@ -850,15 +913,15 @@
           "score": 0.71
         },
         {
+          "ref": "1414",
+          "url": "https://babolat.co.il/product/1414",
+          "title": "מחבט טניס בבולט 255 גרם Pure Aero S Lite Gen9 Babolat",
+          "score": 0.38
+        },
+        {
           "ref": "1375",
           "url": "https://babolat.co.il/product/1375",
           "title": "מחבט טניס בבולט 300 גרם Pure Aero Gen9 Babolat",
-          "score": 0.32
-        },
-        {
-          "ref": "1419",
-          "url": "https://babolat.co.il/product/1419",
-          "title": "תיק טניס בבולט Backpack Pure Aero 2026 Gen9 Babolat",
           "score": 0.32
         }
       ]
@@ -1002,9 +1065,10 @@
       "supplier": "babolat",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 0 (4\")"
+      ],
       "supplierSizes": [
-        "0",
         "1",
         "2",
         "3"
@@ -1016,7 +1080,7 @@
       },
       "supplierTitle": "מחבט טניס בבולט 270 גרם Pure Drive Lite Gen11 Babolat",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 0 (4\"), ידית 1 (1/8 4), ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4), ידית 2 (1/4 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -1221,7 +1285,7 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [],
       "supplierSizes": [],
       "link": {
@@ -1231,7 +1295,7 @@
       },
       "supplierTitle": "תיק טניס | Blade V10 Backpack",
       "supplierColor": "Championship Green (ירוק)",
-      "detail": "במלאי באתר וילסון",
+      "detail": "אזל באתר וילסון",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -1258,11 +1322,11 @@
       "after": true,
       "unavailableSizes": [
         "36",
+        "2/3 36",
         "38"
       ],
       "supplierSizes": [
         "34",
-        "⅔36",
         "⅓37",
         "⅔38"
       ],
@@ -1273,7 +1337,7 @@
       },
       "supplierTitle": "נעלי טניס ג'וניור | Junior Rush Pro L",
       "supplierColor": "לבן",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 2/3 36, 1/3 37, 2/3 38",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 1/3 37, 2/3 38",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -1792,11 +1856,11 @@
       "before": false,
       "after": true,
       "unavailableSizes": [
+        "40",
+        "42",
         "43"
       ],
       "supplierSizes": [
-        "40",
-        "42",
         "44"
       ],
       "link": {
@@ -1806,7 +1870,7 @@
       },
       "supplierTitle": "נעלי טניס YONEX SONICAGE Men White",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 40, 42, 44 · מידות שהספק לא מציע בכלל: 43",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 44 · מידות שהספק לא מציע בכלל: 40, 42, 43",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -1982,9 +2046,10 @@
       "supplier": "wilson",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -1994,7 +2059,7 @@
       },
       "supplierTitle": "מחבט טניס | Blade Feel 103",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2214,7 +2279,7 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [],
       "supplierSizes": [],
       "link": {
@@ -2224,7 +2289,7 @@
       },
       "supplierTitle": "מחבט טניס לילדים | Burn Spin Jr 25 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי באתר וילסון",
+      "detail": "אזל באתר וילסון",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2425,9 +2490,7 @@
       "unavailableSizes": [
         "ידית 3 (3/8 4)"
       ],
-      "supplierSizes": [
-        "4 1/4\" (2)"
-      ],
+      "supplierSizes": [],
       "link": {
         "ref": "39783",
         "url": "https://wilson.co.il/product/clash-100-v3-reverse-tennis-racket/",
@@ -2501,14 +2564,13 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [
         "ידית 1 (1/8 4)",
+        "ידית 2 (1/4 4)",
         "ידית 3 (3/8 4)"
       ],
-      "supplierSizes": [
-        "4 1/4\" (2)"
-      ],
+      "supplierSizes": [],
       "link": {
         "ref": "39786",
         "url": "https://wilson.co.il/product/clash-100l-v3-reverse-tennis-racket/",
@@ -2516,7 +2578,7 @@
       },
       "supplierTitle": "מחבט טניס | Clash 100L V3 Reverse",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4)",
+      "detail": "אף אחת מהמידות שלך לא זמינה אצל הספק",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2655,9 +2717,10 @@
       "supplier": "wilson",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -2667,7 +2730,7 @@
       },
       "supplierTitle": "מחבט טניס | CLASH Team 103 V3.0",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2686,16 +2749,16 @@
       "before": true,
       "after": true,
       "unavailableSizes": [
+        "1/3 37",
         "38",
+        "2/3 38",
         "1/3 39",
         "40",
         "2/3 40"
       ],
       "supplierSizes": [
         "36",
-        "⅔36",
-        "⅓37",
-        "⅔38"
+        "⅔36"
       ],
       "link": {
         "ref": "39981",
@@ -2704,7 +2767,7 @@
       },
       "supplierTitle": "נעלי טניס לנשים | Intrigue Pro",
       "supplierColor": "לבן",
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 36, 2/3 36, 1/3 37, 2/3 38",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: 36, 2/3 36",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -2985,14 +3048,13 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": false,
-      "after": true,
+      "after": false,
       "unavailableSizes": [
         "ידית 1 (1/8 4)",
+        "ידית 2 (1/4 4)",
         "ידית 3 (3/8 4)"
       ],
-      "supplierSizes": [
-        "4 1/4\" (2)"
-      ],
+      "supplierSizes": [],
       "link": {
         "ref": "31636",
         "url": "https://wilson.co.il/product/rf-01/",
@@ -3000,7 +3062,7 @@
       },
       "supplierTitle": "מחבט טניס | RF 01 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4)",
+      "detail": "אף אחת מהמידות שלך לא זמינה אצל הספק",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3104,7 +3166,7 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": true,
-      "after": true,
+      "after": false,
       "unavailableSizes": [],
       "supplierSizes": [],
       "link": {
@@ -3114,7 +3176,7 @@
       },
       "supplierTitle": "תיק טניס | RF BACKPACK BLACK",
       "supplierColor": null,
-      "detail": "במלאי באתר וילסון",
+      "detail": "אזל באתר וילסון",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3596,9 +3658,10 @@
       "supplier": "wilson",
       "before": false,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -3608,7 +3671,7 @@
       },
       "supplierTitle": "מחבט טניס | Ultra 100 V5 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3630,7 +3693,6 @@
         "ידית 3 (3/8 4)"
       ],
       "supplierSizes": [
-        "4\" (0)",
         "4 1/8\" (1)",
         "4 1/4\" (2)"
       ],
@@ -3658,7 +3720,7 @@
       "outcome": "linked",
       "supplier": "wilson",
       "before": true,
-      "after": true,
+      "after": false,
       "unavailableSizes": [],
       "supplierSizes": [],
       "link": {
@@ -3668,7 +3730,7 @@
       },
       "supplierTitle": "מחבט טניס | Ultra 25 V5 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי באתר וילסון",
+      "detail": "אזל באתר וילסון",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3744,10 +3806,11 @@
       "supplier": "wilson",
       "before": true,
       "after": true,
-      "unavailableSizes": [],
+      "unavailableSizes": [
+        "ידית 2 (1/4 4)"
+      ],
       "supplierSizes": [
         "4 1/8\" (1)",
-        "4 1/4\" (2)",
         "4 3/8\" (3)"
       ],
       "link": {
@@ -3757,7 +3820,7 @@
       },
       "supplierTitle": "מחבט טניס | Ultra Team V5 Tennis Racket",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4), ידית 3 (3/8 4), ידית 2 (1/4 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3815,11 +3878,11 @@
       "before": true,
       "after": true,
       "unavailableSizes": [
-        "ידית 2 (1/4 4)",
-        "ידית 3 (3/8 4)"
+        "ידית 1 (1/8 4)",
+        "ידית 2 (1/4 4)"
       ],
       "supplierSizes": [
-        "G1 - Blast blue"
+        "G3 - blast blue"
       ],
       "link": {
         "ref": "https://www.tennis-online.co.il/product/yonex-ezone-100-blast-blue-300g-8th-gen-unstrung/",
@@ -3828,7 +3891,7 @@
       },
       "supplierTitle": "YONEX EZONE 100 300g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 1 (1/8 4) · מידות שהספק לא מציע בכלל: ידית 2 (1/4 4), ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4) · מידות שהספק לא מציע בכלל: ידית 1 (1/8 4), ידית 2 (1/4 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3847,10 +3910,10 @@
       "before": true,
       "after": true,
       "unavailableSizes": [
-        "ידית 1 (1/8 4)",
-        "ידית 2 (1/4 4)"
+        "ידית 1 (1/8 4)"
       ],
       "supplierSizes": [
+        "1/4 4 - G2",
         "3/8 4 - G3"
       ],
       "link": {
@@ -3860,7 +3923,7 @@
       },
       "supplierTitle": "YONEX EZONE 100L Blast Blue 285g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 3 (3/8 4), ידית 2 (1/4 4) · מידות שהספק לא מציע בכלל: ידית 1 (1/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -3877,12 +3940,12 @@
       "outcome": "linked",
       "supplier": "yonex",
       "before": true,
-      "after": false,
-      "unavailableSizes": [
-        "ידית 2 (1/4 4)",
-        "ידית 3 (3/8 4)"
+      "after": true,
+      "unavailableSizes": [],
+      "supplierSizes": [
+        "G3 - blast blue",
+        "G2 - Blast blue"
       ],
-      "supplierSizes": [],
       "link": {
         "ref": "https://www.tennis-online.co.il/product/yonex-ezone-98-blast-blue-305g-8th-gen-unstrung/",
         "url": "https://www.tennis-online.co.il/product/yonex-ezone-98-blast-blue-305g-8th-gen-unstrung/",
@@ -3890,7 +3953,7 @@
       },
       "supplierTitle": "YONEX EZONE 98 305g (8th gen.) Unstrung",
       "supplierColor": null,
-      "detail": "אף אחת מהמידות שלך לא זמינה אצל הספק · מידות שהספק לא מציע בכלל: ידית 2 (1/4 4)",
+      "detail": "במלאי אצל הספק. מידות שאפשר למכור: ידית 2 (1/4 4), ידית 3 (3/8 4)",
       "linkReason": "התאמה ודאית",
       "suggestions": [
         {
@@ -4446,6 +4509,13 @@
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
         {
+          "ref": "1570",
+          "url": "https://babolat.co.il/product/1570",
+          "title": "נעלי טניס בבולט Propulse 3 AC Junior Babolat",
+          "color": "Forever Blue",
+          "score": 1
+        },
+        {
           "ref": "1346",
           "url": "https://babolat.co.il/product/1346",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
@@ -4457,13 +4527,6 @@
           "url": "https://babolat.co.il/product/1347",
           "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
           "color": "Blue / White",
-          "score": 1
-        },
-        {
-          "ref": "1383",
-          "url": "https://babolat.co.il/product/1383",
-          "title": "נעלי טניס בבולט Propulse 3 AC Junior Boy Babolat",
-          "color": "Black / Blue",
           "score": 1
         }
       ]
@@ -4527,37 +4590,6 @@
           "score": 1
         },
         {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 1
-        }
-      ]
-    },
-    {
-      "id": "zcamukbly",
-      "name": "BABOLAT JET MACH 3 AC GIRL LIGTH BLUE",
-      "outcome": "needs_link",
-      "supplier": "babolat",
-      "before": true,
-      "after": true,
-      "unavailableSizes": [],
-      "supplierSizes": null,
-      "link": null,
-      "supplierTitle": null,
-      "supplierColor": null,
-      "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
-      "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
-      "suggestions": [
-        {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 1
-        },
-        {
           "ref": "1175",
           "url": "https://babolat.co.il/product/1175",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
@@ -4582,13 +4614,6 @@
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
         {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 0.6
-        },
-        {
           "ref": "1173",
           "url": "https://babolat.co.il/product/1173",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
@@ -4600,6 +4625,13 @@
           "url": "https://babolat.co.il/product/1175",
           "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
           "color": "French Blue",
+          "score": 0.6
+        },
+        {
+          "ref": "1372",
+          "url": "https://babolat.co.il/product/1372",
+          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Girl Babolat",
+          "color": "Red",
           "score": 0.6
         }
       ]
@@ -4619,13 +4651,6 @@
       "detail": "יש כמה מוצרים דומים אצל הספק — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
       "linkReason": "יש כמה מוצרים דומים אצל הספק — דרוש אישור",
       "suggestions": [
-        {
-          "ref": "972",
-          "url": "https://babolat.co.il/product/972",
-          "title": "נעלי טניס בבולט Jet Mach 3 AC Junior Babolat",
-          "color": "Angel Blue",
-          "score": 1
-        },
         {
           "ref": "1175",
           "url": "https://babolat.co.il/product/1175",
@@ -4921,6 +4946,13 @@
           "url": "https://babolat.co.il/product/1298",
           "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
           "color": "Grey / White",
+          "score": 1
+        },
+        {
+          "ref": "1574",
+          "url": "https://babolat.co.il/product/1574",
+          "title": "נעלי טניס בבולט Propulse Fury 3 AC Babolat",
+          "color": "Port Royale",
           "score": 1
         }
       ]
@@ -6328,13 +6360,6 @@
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
         {
-          "ref": "40908",
-          "url": "https://wilson.co.il/product/roland-garros-2026-team-%d7%aa%d7%99%d7%a7-%d7%92%d7%91/",
-          "title": "תיק גב | ROLAND GARROS 2026 TEAM",
-          "color": "חום",
-          "score": 0.5
-        },
-        {
           "ref": "37951",
           "url": "https://wilson.co.il/product/roland-garros-team-6pk-cream/",
           "title": "תיק טניס | Roland Garros Team 6PK Cream",
@@ -6347,6 +6372,13 @@
           "title": "תיק טניס | Team Backpack",
           "color": "לבן",
           "score": 0.5
+        },
+        {
+          "ref": "40901",
+          "url": "https://wilson.co.il/product/roland-garros-2026-team-%d7%9c-3-%d7%9e%d7%97%d7%91%d7%98%d7%99%d7%9d/",
+          "title": "תיק ל-3 מחבטים | ROLAND GARROS 2026 TEAM",
+          "color": "חום",
+          "score": 0.38
         }
       ]
     },
@@ -6541,12 +6573,6 @@
       "detail": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור. המלאי לא שונה עד שתאשר את המוצר אצל הספק.",
       "linkReason": "ההתאמה הכי טובה לא מספיק קרובה — דרוש אישור",
       "suggestions": [
-        {
-          "ref": "https://www.tennis-online.co.il/product/yonex-club-backpack-2522-red/",
-          "url": "https://www.tennis-online.co.il/product/yonex-club-backpack-2522-red/",
-          "title": "תיק גב טניס YONEX CLUB backpack 2522 red",
-          "score": 0.55
-        },
         {
           "ref": "https://www.tennis-online.co.il/product/yonex-club-line-backpack-26l/",
           "url": "https://www.tennis-online.co.il/product/yonex-club-line-backpack-26l/",
